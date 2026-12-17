@@ -1,0 +1,11 @@
+dimension,check_name,failed_rows,total_rows,fail_rate_pct,result
+uniqueness,order_id unique (extra duplicate rows),76,2655,2.86,FAIL
+referential,customer_id exists in customers,46,2655,1.73,FAIL
+validity,order_date is a real YYYY-MM-DD date,44,2655,1.66,FAIL
+validity,amount is a positive number,43,2655,1.62,FAIL
+validity,status in allowed set,24,2655,0.9,FAIL
+completeness,order_date present,13,2655,0.49,FAIL
+completeness,status present,13,2655,0.49,FAIL
+completeness,amount present,10,2655,0.38,FAIL
+completeness,order_id present,8,2655,0.3,FAIL
+completeness,customer_id present,8,2655,0.3,FAIL

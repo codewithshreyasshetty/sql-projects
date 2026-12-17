@@ -1,0 +1,13 @@
+lane,shipments,delivered,on_time_pct,avg_transit_days,total_cost,cost_per_kg,avg_weight_kg,damage_rate_pct
+Kolkata -> Guwahati,194,192,77.1,3.27,1934.14,1.32,7.58,0.52
+Delhi -> Kolkata,257,256,79.3,4.25,3229.2,1.62,7.78,1.17
+Bengaluru -> Chennai,196,195,80.0,1.65,953.9,0.66,7.41,0.51
+Delhi -> Jaipur,208,207,81.2,1.65,1058.84,0.69,7.4,0.97
+Ahmedabad -> Mumbai,215,214,81.8,2.21,1505.99,0.9,7.78,0.47
+Mumbai -> Delhi,222,221,84.6,3.1,2351.56,1.36,7.77,1.36
+Bengaluru -> Hyderabad,217,215,85.6,2.17,1365.18,0.92,6.85,2.33
+Mumbai -> Pune,218,218,86.2,1.53,1095.44,0.7,7.21,0.46
+Chennai -> Kolkata,229,227,86.3,4.06,2407.53,1.5,7.02,2.2
+Mumbai -> Bengaluru,185,185,86.5,3.08,1739.8,1.27,7.41,0.54
+Hyderabad -> Delhi,235,232,86.6,3.16,2084.07,1.25,7.1,1.72
+Pune -> Ahmedabad,224,222,87.8,2.08,1433.39,0.92,6.93,3.15

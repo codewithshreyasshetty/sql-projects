@@ -1,0 +1,7 @@
+run_id,run_date,source_rows,clean_rows,quarantined_rows,quarantine_rate_pct,quality_score_pct,quarantine_rate_change_pp,cumulative_source_rows,cumulative_quarantined_rows
+1,2026-07-01,371,353,18,4.85,95.15,,371,18
+2,2026-08-01,418,396,22,5.26,94.74,0.41,789,40
+3,2026-09-01,424,401,23,5.42,94.58,0.16,1213,63
+4,2026-10-01,445,406,39,8.76,91.24,3.34,1658,102
+5,2026-11-01,480,421,59,12.29,87.71,3.53,2138,161
+6,2026-12-01,517,429,88,17.02,82.98,4.73,2655,249

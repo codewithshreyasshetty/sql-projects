@@ -1,0 +1,9 @@
+supplier_id,supplier_name,country,promised_lead_days,purchase_orders,received_orders,in_transit_orders,avg_actual_lead_days,avg_days_late,on_time_pct,fill_rate_pct
+8,Jaipur Textiles,India,12,14,14,0,13.5,1.5,42.9,97.7
+5,Ho Chi Minh Plastics,Vietnam,24,30,28,2,24.6,0.6,46.4,96.1
+1,Shenzhen BrightTech,China,28,28,24,4,29.0,1.0,50.0,92.2
+7,Seoul Semi Systems,South Korea,20,6,6,0,18.7,-1.3,66.7,86.6
+2,Pune Components Ltd,India,14,40,40,0,12.4,-1.6,75.0,98.9
+6,Gdansk Metalworks,Poland,18,16,16,0,15.8,-2.3,81.3,96.6
+3,Bavaria Werk GmbH,Germany,21,7,7,0,16.9,-4.1,85.7,83.3
+4,Austin Supply Co,USA,10,19,19,0,6.1,-3.9,100.0,92.7

@@ -1,0 +1,7 @@
+department,employees,leavers,active_employees,attrition_pct,avg_active_salary_inr,avg_performance_rating,avg_leaver_tenure_years
+Sales,111,25,86,22.5,899453.0,3.28,1.45
+Support,96,19,77,19.8,821831.0,3.28,1.34
+Operations,97,14,83,14.4,870253.0,3.32,1.61
+Engineering,167,18,149,10.8,1937174.0,3.38,1.27
+Marketing,73,7,66,9.6,1090667.0,3.34,1.23
+Finance,56,2,54,3.6,1427537.0,3.39,1.67

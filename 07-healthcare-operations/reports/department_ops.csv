@@ -1,0 +1,7 @@
+department,appointments,completed,no_shows,cancelled,no_show_rate_pct,avg_wait_minutes,avg_lead_days
+Dermatology,730,524,155,51,22.8,18.3,6.0
+Pediatrics,988,725,192,71,20.9,20.5,5.9
+General Medicine,1709,1285,304,120,19.1,30.4,6.0
+Orthopedics,892,697,129,66,15.6,28.3,5.7
+Cardiology,973,781,126,66,13.9,26.7,5.9
+Neurology,708,570,78,60,12.0,34.1,6.0

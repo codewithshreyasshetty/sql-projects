@@ -1,0 +1,7 @@
+channel,leads,qualified,demos,opportunities,customers,lead_to_qualified_pct,qualified_to_demo_pct,demo_to_opportunity_pct,opportunity_to_customer_pct,lead_to_customer_pct,revenue,avg_days_to_convert
+Webinar,336,208,144,80,41,61.9,69.2,55.6,51.3,12.2,127825.56,48.0
+Referral,246,141,86,54,24,57.3,61.0,62.8,44.4,9.76,87073.7,42.4
+Paid Search,1297,674,357,197,80,52.0,53.0,55.2,40.6,6.17,200570.68,42.1
+Email,1092,507,253,131,63,46.4,49.9,51.8,48.1,5.77,124817.91,44.9
+Content / SEO,1138,486,220,102,41,42.7,45.3,46.4,40.2,3.6,93020.82,46.5
+Paid Social,1633,617,231,111,39,37.8,37.4,48.1,35.1,2.39,55039.36,43.8

@@ -1,0 +1,257 @@
+transaction_id,account_id,txn_ts,amount_inr,channel,merchant_category,city,home_city,amount_ratio,txns_prior_60m,risk_score,is_fraud
+7503,60,2024-06-09 02:46:16,140105.93,Card,Electronics,Pune,Delhi,5.02,3,7,1
+4985,118,2024-04-17 04:43:08,57081.29,NetBanking,Gift Cards,Delhi,Mumbai,6.49,2,7,1
+2578,41,2024-02-25 01:32:21,55614.82,NetBanking,Crypto,Chennai,Hyderabad,4.39,2,7,1
+7571,25,2024-06-10 01:32:17,55220.7,UPI,Gift Cards,Bengaluru,Delhi,5.86,3,7,1
+7860,69,2024-06-16 04:34:35,51234.7,Card,Jewellery,Pune,Ahmedabad,5.24,2,7,1
+5734,54,2024-05-02 00:25:09,50569.61,UPI,Jewellery,Delhi,Kolkata,5.68,2,7,1
+7572,25,2024-06-10 02:00:28,50153.18,Card,Gift Cards,Bengaluru,Delhi,5.32,4,7,1
+2579,41,2024-02-25 01:51:06,49953.39,UPI,Gift Cards,Chennai,Hyderabad,3.94,3,7,1
+1887,55,2024-02-11 01:35:39,47067.26,Card,Electronics,Mumbai,Kolkata,3.85,2,7,1
+4042,200,2024-03-28 04:31:38,47060.52,Card,Crypto,Hyderabad,Delhi,4.4,3,7,1
+4044,200,2024-03-28 04:51:24,42450.56,Card,Gift Cards,Hyderabad,Delhi,3.97,5,7,1
+3481,81,2024-03-15 04:39:18,38557.0,Card,Electronics,Ahmedabad,Bengaluru,3.94,5,7,1
+8320,204,2024-06-26 00:55:13,29627.06,Card,Electronics,Mumbai,Bengaluru,3.84,2,7,1
+4318,97,2024-04-03 01:57:15,14035.8,Card,Gift Cards,Hyderabad,Chennai,4.21,4,7,1
+7619,235,2024-06-11 03:47:53,12404.76,Card,Gift Cards,Bengaluru,Chennai,3.33,2,7,1
+8101,141,2024-06-22 02:44:28,9796.02,UPI,Gift Cards,Bengaluru,Chennai,3.64,2,7,1
+660,191,2024-01-15 03:42:44,8096.59,Card,Crypto,Chennai,Delhi,3.11,2,7,1
+6183,49,2024-05-11 03:03:26,7022.92,UPI,Electronics,Ahmedabad,Chennai,3.11,3,7,1
+4148,174,2024-03-30 14:53:15,127412.81,Card,Crypto,Delhi,Hyderabad,3.83,3,6,1
+6830,11,2024-05-25 03:59:20,52908.13,Card,Crypto,Kolkata,Kolkata,4.29,2,6,1
+516,18,2024-01-12 01:53:12,52437.54,UPI,Electronics,Chennai,Chennai,4.64,3,6,1
+5532,212,2024-04-28 04:24:55,47987.96,UPI,Jewellery,Delhi,Delhi,3.04,4,6,1
+4041,200,2024-03-28 04:27:12,47844.87,NetBanking,Travel,Hyderabad,Delhi,4.48,2,6,1
+515,18,2024-01-12 01:43:08,47165.64,Card,Gift Cards,Chennai,Chennai,4.18,2,6,1
+517,18,2024-01-12 02:09:05,38302.25,Card,Crypto,Chennai,Chennai,3.39,4,6,1
+4043,200,2024-03-28 04:35:27,21989.8,UPI,Electronics,Hyderabad,Delhi,2.06,4,6,1
+3478,81,2024-03-15 03:53:45,20988.29,UPI,Electronics,Ahmedabad,Bengaluru,2.14,2,6,1
+7570,25,2024-06-10 01:28:51,19089.02,UPI,Electronics,Bengaluru,Delhi,2.03,2,6,1
+4169,66,2024-03-31 02:35:59,15103.7,Card,Electronics,Mumbai,Mumbai,5.17,2,6,1
+2339,157,2024-02-20 04:46:03,14236.23,Card,Travel,Ahmedabad,Delhi,4.66,4,6,1
+1480,171,2024-02-01 17:11:29,14041.72,Card,Jewellery,Pune,Delhi,4.7,4,6,1
+4171,66,2024-03-31 02:52:40,13588.67,Card,Crypto,Mumbai,Mumbai,4.65,4,6,1
+3040,78,2024-03-05 15:02:37,11366.6,Card,Crypto,Ahmedabad,Delhi,3.18,4,6,1
+455,62,2024-01-10 17:46:24,11100.97,Card,Electronics,Bengaluru,Hyderabad,5.33,3,6,1
+3035,78,2024-03-05 14:20:04,10731.48,UPI,Crypto,Ahmedabad,Delhi,3.0,2,6,1
+4317,97,2024-04-03 01:56:13,9878.74,Card,Gift Cards,Hyderabad,Chennai,2.97,3,6,1
+4438,77,2024-04-05 19:44:43,8877.53,NetBanking,Electronics,Bengaluru,Pune,3.51,3,6,1
+4316,97,2024-04-03 01:46:28,8063.85,NetBanking,Gift Cards,Hyderabad,Chennai,2.42,2,6,1
+2735,153,2024-02-28 00:39:22,7976.17,Card,Crypto,Chennai,Hyderabad,2.69,3,6,1
+2734,153,2024-02-28 00:25:30,7947.93,UPI,Electronics,Chennai,Hyderabad,2.68,2,6,1
+2340,157,2024-02-20 04:48:27,7842.44,UPI,Jewellery,Ahmedabad,Delhi,2.57,5,6,1
+4437,77,2024-04-05 19:26:00,7780.72,Card,Jewellery,Bengaluru,Pune,3.08,2,6,1
+2361,51,2024-02-20 12:30:01,7511.87,NetBanking,Jewellery,Pune,Ahmedabad,3.56,3,6,1
+2337,157,2024-02-20 04:28:01,6411.41,Card,Gift Cards,Ahmedabad,Delhi,2.1,2,6,1
+4147,174,2024-03-30 14:29:58,140103.34,UPI,Travel,Delhi,Hyderabad,4.21,2,5,1
+7501,60,2024-06-09 02:36:29,120182.94,Card,Jewellery,Pune,Delhi,4.31,1,5,1
+4150,174,2024-03-30 15:26:06,82775.11,Card,Jewellery,Delhi,Hyderabad,2.49,4,5,1
+4149,174,2024-03-30 14:57:22,66686.35,Card,Electronics,Delhi,Hyderabad,2.0,4,5,1
+8319,204,2024-06-26 00:40:20,50820.41,Card,Jewellery,Mumbai,Bengaluru,6.59,1,5,1
+518,18,2024-01-12 02:35:19,47803.96,NetBanking,Travel,Chennai,Chennai,4.23,4,5,1
+1885,55,2024-02-11 01:15:38,47526.21,Card,Crypto,Mumbai,Kolkata,3.89,0,5,1
+5531,212,2024-04-28 04:10:41,46920.89,UPI,Gift Cards,Delhi,Delhi,2.97,4,5,1
+7502,60,2024-06-09 02:37:00,46169.23,Card,Crypto,Pune,Delhi,1.66,2,5,1
+5530,212,2024-04-28 03:56:45,44037.85,Card,Gift Cards,Delhi,Delhi,2.79,3,5,1
+4983,118,2024-04-17 04:17:24,42969.37,NetBanking,Electronics,Delhi,Mumbai,4.89,0,5,1
+1886,55,2024-02-11 01:21:18,41156.64,NetBanking,Gift Cards,Mumbai,Kolkata,3.37,1,5,1
+3476,81,2024-03-15 03:39:31,40646.75,Card,Gift Cards,Ahmedabad,Bengaluru,4.15,0,5,1
+5529,212,2024-04-28 03:42:32,39025.2,Card,Crypto,Delhi,Delhi,2.47,2,5,1
+7568,25,2024-06-10 01:16:08,28896.13,NetBanking,Jewellery,Bengaluru,Delhi,3.07,0,5,1
+4984,118,2024-04-17 04:24:13,28040.56,NetBanking,Jewellery,Delhi,Mumbai,3.19,1,5,1
+7573,25,2024-06-10 02:16:18,27278.69,UPI,Travel,Bengaluru,Delhi,2.9,4,5,1
+3479,81,2024-03-15 04:03:02,26306.86,Card,Travel,Ahmedabad,Bengaluru,2.69,3,5,1
+1888,55,2024-02-11 01:36:04,23633.17,UPI,Gift Cards,Mumbai,Kolkata,1.93,3,5,1
+1889,55,2024-02-11 01:39:35,20521.88,Card,Jewellery,Mumbai,Kolkata,1.68,4,5,1
+3480,81,2024-03-15 04:18:44,14851.59,NetBanking,Electronics,Ahmedabad,Bengaluru,1.52,4,5,1
+8155,28,2024-06-22 22:33:10,14382.55,Card,Travel,Hyderabad,Bengaluru,5.22,4,5,1
+2335,157,2024-02-20 04:06:18,14366.12,Card,Crypto,Ahmedabad,Delhi,4.7,0,5,1
+6181,49,2024-05-11 02:37:56,14186.05,Card,Electronics,Ahmedabad,Chennai,6.28,1,5,1
+2732,153,2024-02-28 00:15:37,14057.43,Card,Electronics,Chennai,Hyderabad,4.74,0,5,1
+8153,28,2024-06-22 21:48:58,13857.23,Card,Travel,Hyderabad,Bengaluru,5.03,3,5,1
+2733,153,2024-02-28 00:24:57,13561.71,Card,Electronics,Chennai,Hyderabad,4.57,1,5,1
+5397,57,2024-04-25 13:37:20,12256.78,UPI,Electronics,Ahmedabad,Ahmedabad,3.94,4,5,1
+5177,70,2024-04-21 03:23:50,11637.52,NetBanking,Gift Cards,Kolkata,Pune,3.98,1,5,1
+754,33,2024-01-16 19:31:11,11046.61,UPI,Travel,Delhi,Kolkata,4.55,2,5,1
+5396,57,2024-04-25 13:31:16,10998.71,UPI,Gift Cards,Ahmedabad,Ahmedabad,3.53,3,5,1
+4315,97,2024-04-03 01:45:31,10798.82,Card,Crypto,Hyderabad,Chennai,3.24,1,5,1
+739,94,2024-01-16 13:42:07,8627.81,Card,Travel,Kolkata,Pune,3.2,2,5,1
+659,191,2024-01-15 03:41:45,8577.45,NetBanking,Jewellery,Chennai,Delhi,3.29,1,5,1
+4439,77,2024-04-05 19:58:17,8342.4,NetBanking,Travel,Bengaluru,Pune,3.3,4,5,1
+8152,28,2024-06-22 21:38:02,7701.36,Card,Jewellery,Hyderabad,Bengaluru,2.79,2,5,1
+4170,66,2024-03-31 02:46:52,7080.96,UPI,Jewellery,Mumbai,Mumbai,2.42,3,5,1
+1591,146,2024-02-04 02:05:58,6890.14,NetBanking,Crypto,Chennai,Mumbai,3.34,0,5,1
+6364,68,2024-05-14 18:34:37,6778.77,NetBanking,Gift Cards,Chennai,Delhi,2.57,2,5,1
+808,40,2024-01-18 02:28:55,6549.7,UPI,Travel,Ahmedabad,Hyderabad,2.19,2,5,1
+810,40,2024-01-18 03:01:42,6044.36,UPI,Travel,Ahmedabad,Hyderabad,2.02,4,5,1
+2182,236,2024-02-17 02:17:53,5633.31,Card,Electronics,Delhi,Bengaluru,3.45,0,5,1
+2338,157,2024-02-20 04:36:34,5577.65,UPI,Electronics,Ahmedabad,Delhi,1.83,3,5,1
+811,40,2024-01-18 03:22:41,4984.07,UPI,Gift Cards,Ahmedabad,Hyderabad,1.67,4,5,1
+2360,51,2024-02-20 12:29:20,4695.63,UPI,Crypto,Pune,Ahmedabad,2.22,2,5,1
+4319,97,2024-04-03 02:28:20,4076.19,Card,Electronics,Hyderabad,Chennai,1.22,5,5,1
+6182,49,2024-05-11 02:56:05,3656.03,UPI,Crypto,Ahmedabad,Chennai,1.62,2,5,1
+1349,230,2024-01-30 08:30:59,104572.16,NetBanking,Crypto,Pune,Hyderabad,5.43,0,4,0
+7500,60,2024-06-09 02:25:57,81268.83,Card,Electronics,Pune,Delhi,2.91,0,4,1
+7512,188,2024-06-09 09:49:01,80325.99,Card,Crypto,Ahmedabad,Ahmedabad,2.93,3,4,1
+7513,188,2024-06-09 09:50:53,69591.0,UPI,Gift Cards,Ahmedabad,Ahmedabad,2.54,4,4,1
+7569,25,2024-06-10 01:23:06,46407.13,NetBanking,Travel,Bengaluru,Delhi,4.93,1,4,1
+513,18,2024-01-12 01:25:57,38969.76,Card,Gift Cards,Chennai,Chennai,3.45,0,4,1
+514,18,2024-01-12 01:37:46,36340.98,NetBanking,Jewellery,Chennai,Chennai,3.22,1,4,1
+2576,41,2024-02-25 01:18:06,33684.09,Card,Crypto,Chennai,Hyderabad,2.66,0,4,1
+7858,69,2024-06-16 04:14:03,32812.69,NetBanking,Travel,Pune,Ahmedabad,3.36,0,4,1
+5732,54,2024-05-02 00:05:25,24917.48,Card,Gift Cards,Delhi,Kolkata,2.8,0,4,1
+3477,81,2024-03-15 03:51:11,24236.27,Card,Crypto,Ahmedabad,Bengaluru,2.48,1,4,1
+4039,200,2024-03-28 04:15:41,23832.85,Card,Gift Cards,Hyderabad,Delhi,2.23,0,4,1
+8063,133,2024-06-21 00:16:25,21928.88,UPI,Gift Cards,Pune,Pune,3.04,0,4,1
+6831,11,2024-05-25 04:03:39,17758.43,Card,Gift Cards,Kolkata,Kolkata,1.44,3,4,1
+6832,11,2024-05-25 04:25:16,17152.51,UPI,Gift Cards,Kolkata,Kolkata,1.39,4,4,1
+6361,68,2024-05-14 18:18:55,14859.62,NetBanking,Jewellery,Chennai,Delhi,5.63,0,4,1
+8099,141,2024-06-22 02:20:23,14678.44,Card,Travel,Bengaluru,Chennai,5.45,0,4,1
+3032,78,2024-03-05 14:06:42,14399.33,NetBanking,Gift Cards,Ahmedabad,Delhi,4.03,0,4,1
+4436,77,2024-04-05 19:23:13,13621.51,Card,Electronics,Bengaluru,Pune,5.38,1,4,1
+3034,78,2024-03-05 14:20:02,12930.32,Card,Gift Cards,Ahmedabad,Delhi,3.62,1,4,1
+734,94,2024-01-16 13:16:13,12084.49,UPI,Gift Cards,Kolkata,Pune,4.49,0,4,1
+453,62,2024-01-10 17:45:26,12017.23,Card,Crypto,Bengaluru,Hyderabad,5.77,1,4,1
+2054,220,2024-02-14 14:10:35,10779.02,Card,Electronics,Hyderabad,Pune,4.4,0,4,0
+735,94,2024-01-16 13:21:58,10643.67,UPI,Jewellery,Kolkata,Pune,3.95,1,4,1
+752,33,2024-01-16 19:17:30,10637.08,NetBanking,Crypto,Delhi,Kolkata,4.38,0,4,1
+5395,57,2024-04-25 13:17:24,10403.14,NetBanking,Travel,Ahmedabad,Ahmedabad,3.34,2,4,1
+4168,66,2024-03-31 02:31:13,10273.56,UPI,Jewellery,Mumbai,Mumbai,3.51,1,4,1
+4434,77,2024-04-05 19:14:42,9811.16,UPI,Gift Cards,Bengaluru,Pune,3.88,0,4,1
+5176,70,2024-04-21 03:15:50,9528.05,Card,Travel,Kolkata,Pune,3.26,0,4,1
+5398,57,2024-04-25 13:57:38,9292.32,Card,Electronics,Ahmedabad,Ahmedabad,2.99,5,4,1
+6180,49,2024-05-11 02:30:09,9219.18,Card,Travel,Ahmedabad,Chennai,4.08,0,4,1
+807,40,2024-01-18 02:25:02,9022.9,Card,Travel,Ahmedabad,Hyderabad,3.02,1,4,1
+6362,68,2024-05-14 18:25:36,8513.34,UPI,Crypto,Chennai,Delhi,3.23,1,4,1
+945,176,2024-01-21 04:35:11,8478.66,Card,Gift Cards,Mumbai,Mumbai,3.62,0,4,0
+658,191,2024-01-15 03:33:10,8465.45,Card,Travel,Chennai,Delhi,3.25,0,4,1
+6765,219,2024-05-23 17:50:11,8086.14,Card,Gift Cards,Hyderabad,Chennai,4.07,0,4,0
+7899,247,2024-06-17 02:00:53,7509.93,Card,Jewellery,Hyderabad,Hyderabad,3.55,0,4,1
+5555,95,2024-04-28 12:51:00,7411.61,Card,Crypto,Mumbai,Pune,3.53,0,4,1
+2359,51,2024-02-20 12:20:26,6818.95,UPI,Gift Cards,Pune,Ahmedabad,3.23,1,4,1
+2242,198,2024-02-18 03:38:44,6011.43,Card,Travel,Hyderabad,Chennai,3.3,0,4,1
+4351,67,2024-04-04 04:36:17,5888.82,Card,Crypto,Kolkata,Mumbai,2.83,0,4,1
+1479,171,2024-02-01 17:03:26,5167.62,Card,Gift Cards,Pune,Delhi,1.73,3,4,1
+3037,78,2024-03-05 14:27:04,5058.16,Card,Jewellery,Ahmedabad,Delhi,1.41,3,4,1
+1476,171,2024-02-01 16:37:25,4991.04,Card,Electronics,Pune,Delhi,1.67,2,4,1
+809,40,2024-01-18 02:44:55,4836.89,Card,Travel,Ahmedabad,Hyderabad,1.62,3,4,1
+7977,89,2024-06-19 00:43:25,4342.26,Card,Gift Cards,Pune,Ahmedabad,2.6,0,4,1
+5178,70,2024-04-21 03:29:49,4035.28,NetBanking,Travel,Kolkata,Pune,1.38,2,4,1
+454,62,2024-01-10 17:45:28,3764.71,Card,Crypto,Bengaluru,Hyderabad,1.81,2,4,1
+7509,188,2024-06-09 09:29:50,126252.69,Card,Crypto,Ahmedabad,Ahmedabad,4.6,0,3,1
+4145,174,2024-03-30 14:21:59,105549.94,UPI,Travel,Delhi,Hyderabad,3.17,0,3,1
+1023,174,2024-01-22 18:53:38,105153.32,Card,Electronics,Hyderabad,Hyderabad,3.16,0,3,0
+8016,221,2024-06-19 19:39:40,96120.56,Card,Gift Cards,Chennai,Chennai,4.65,0,3,0
+5649,91,2024-04-29 21:10:06,94291.66,UPI,Gift Cards,Delhi,Delhi,4.76,0,3,0
+4146,174,2024-03-30 14:26:43,84912.38,Card,Crypto,Delhi,Hyderabad,2.55,1,3,1
+7643,221,2024-06-11 15:58:10,79871.79,UPI,Transport,Hyderabad,Chennai,3.87,0,3,0
+6340,3,2024-05-14 12:02:58,65805.55,Card,Electronics,Pune,Pune,3.56,0,3,0
+1169,208,2024-01-26 09:02:22,65770.35,Card,Electronics,Delhi,Delhi,3.08,0,3,0
+5571,103,2024-04-28 17:03:49,62545.22,UPI,Gift Cards,Mumbai,Mumbai,3.2,0,3,0
+580,103,2024-01-13 17:19:40,61278.65,UPI,Gift Cards,Mumbai,Mumbai,3.13,0,3,0
+7664,103,2024-06-11 21:36:11,58814.05,POS,Fuel,Bengaluru,Mumbai,3.01,0,3,0
+8539,65,2024-06-30 10:22:07,57863.43,Card,Jewellery,Kolkata,Kolkata,3.11,0,3,0
+5527,212,2024-04-28 03:14:39,51571.51,Card,Travel,Delhi,Delhi,3.26,0,3,1
+7511,188,2024-06-09 09:41:58,50846.8,UPI,Electronics,Ahmedabad,Ahmedabad,1.85,2,3,1
+8523,148,2024-06-29 18:23:57,50472.81,UPI,Gift Cards,Hyderabad,Kolkata,2.51,0,3,0
+5528,212,2024-04-28 03:24:58,50191.57,UPI,Travel,Delhi,Delhi,3.18,1,3,1
+1515,126,2024-02-02 13:27:33,48158.99,UPI,Groceries,Pune,Ahmedabad,6.43,0,3,0
+7019,156,2024-05-29 02:39:26,43485.11,Card,Jewellery,Ahmedabad,Ahmedabad,2.82,0,3,0
+1099,125,2024-01-24 13:36:38,42414.39,Card,Jewellery,Hyderabad,Hyderabad,5.52,0,3,0
+8502,86,2024-06-29 12:35:56,39894.33,ATM,Cash Withdrawal,Delhi,Pune,3.05,0,3,0
+6828,11,2024-05-25 03:33:59,35772.96,Card,Crypto,Kolkata,Kolkata,2.9,0,3,1
+6829,11,2024-05-25 03:47:06,33939.99,Card,Crypto,Kolkata,Kolkata,2.75,1,3,1
+3366,132,2024-03-12 20:20:30,32408.18,Card,Electronics,Hyderabad,Hyderabad,4.1,0,3,0
+2577,41,2024-02-25 01:26:36,29789.9,Card,Travel,Chennai,Hyderabad,2.35,1,3,1
+5725,101,2024-05-01 20:09:30,29365.95,Card,Electronics,Kolkata,Kolkata,3.75,0,3,0
+3676,161,2024-03-20 08:14:56,29294.24,Card,Jewellery,Ahmedabad,Ahmedabad,3.87,0,3,0
+8165,119,2024-06-23 09:13:23,29149.61,UPI,Transport,Bengaluru,Pune,3.23,0,3,0
+1308,195,2024-01-29 03:20:44,26631.33,POS,Pharmacy,Mumbai,Mumbai,3.29,0,3,0
+3694,144,2024-03-20 16:31:47,26418.5,UPI,Gift Cards,Hyderabad,Hyderabad,3.42,0,3,0
+2247,96,2024-02-18 08:38:05,26068.81,UPI,Gift Cards,Hyderabad,Hyderabad,3.42,0,3,0
+595,82,2024-01-13 22:52:37,25239.21,Card,Electronics,Kolkata,Kolkata,3.86,0,3,0
+6348,44,2024-05-14 14:20:07,24956.26,UPI,Gift Cards,Chennai,Chennai,3.71,0,3,0
+8381,133,2024-06-27 10:44:09,24635.85,UPI,Gift Cards,Pune,Pune,3.42,1,3,0
+5482,231,2024-04-27 07:36:08,22834.16,Card,Gift Cards,Chennai,Chennai,3.03,0,3,0
+7203,246,2024-06-02 09:39:41,22640.57,Card,Gift Cards,Pune,Mumbai,2.92,0,3,0
+8318,204,2024-06-26 00:27:52,21834.76,NetBanking,Travel,Mumbai,Bengaluru,2.83,0,3,1
+8314,228,2024-06-25 20:58:01,21645.33,UPI,Gift Cards,Bengaluru,Bengaluru,3.45,0,3,0
+6776,82,2024-05-24 07:01:35,20299.21,Card,Jewellery,Kolkata,Kolkata,3.1,0,3,0
+8180,240,2024-06-23 12:48:32,19727.31,UPI,Gift Cards,Pune,Pune,3.28,0,3,0
+8235,193,2024-06-24 14:24:58,19600.0,Card,Jewellery,Ahmedabad,Ahmedabad,8.3,0,3,0
+4040,200,2024-03-28 04:21:13,19489.55,Card,Jewellery,Hyderabad,Delhi,1.82,1,3,1
+7866,44,2024-06-16 08:50:37,18489.66,Card,Jewellery,Pune,Chennai,2.75,0,3,0
+6963,232,2024-05-28 00:54:11,18310.54,UPI,Groceries,Bengaluru,Chennai,2.24,0,3,0
+6727,115,2024-05-22 18:49:49,18031.77,UPI,Gift Cards,Bengaluru,Ahmedabad,2.6,0,3,0
+6298,117,2024-05-13 12:15:31,16746.66,POS,Shopping,Pune,Bengaluru,3.01,0,3,0
+1995,82,2024-02-13 11:50:50,16097.82,Card,Electronics,Bengaluru,Kolkata,2.46,1,3,0
+7859,69,2024-06-16 04:22:25,15183.24,Card,Electronics,Pune,Ahmedabad,1.55,1,3,1
+6545,133,2024-05-18 16:34:18,15114.58,UPI,Gift Cards,Hyderabad,Pune,2.1,0,3,1
+3923,150,2024-03-25 17:35:41,14647.31,Card,Electronics,Delhi,Delhi,6.26,0,3,0
+5971,160,2024-05-06 19:16:36,14421.4,Card,Gift Cards,Pune,Pune,6.53,0,3,0
+1537,27,2024-02-02 20:15:23,13890.85,UPI,Gift Cards,Kolkata,Kolkata,7.01,0,3,0
+5391,57,2024-04-25 13:07:36,13371.43,UPI,Electronics,Ahmedabad,Ahmedabad,4.3,0,3,1
+753,33,2024-01-16 19:25:40,13006.92,Card,Travel,Delhi,Kolkata,5.36,1,3,1
+1363,43,2024-01-30 14:39:22,11158.4,Card,Jewellery,Hyderabad,Hyderabad,6.07,0,3,0
+7618,235,2024-06-11 03:29:15,10901.96,NetBanking,Travel,Bengaluru,Chennai,2.93,1,3,1
+1346,111,2024-01-30 00:28:35,9779.62,UPI,Groceries,Mumbai,Mumbai,4.66,0,3,0
+7979,83,2024-06-19 08:05:53,9507.73,UPI,Utilities,Hyderabad,Delhi,3.97,0,3,0
+7617,235,2024-06-11 03:25:26,9455.4,Card,Travel,Bengaluru,Chennai,2.54,0,3,1
+633,181,2024-01-14 15:39:38,9265.97,UPI,Food Delivery,Kolkata,Hyderabad,5.03,0,3,0
+2871,216,2024-03-01 14:27:51,8821.21,ATM,Cash Withdrawal,Bengaluru,Hyderabad,4.97,0,3,0
+210,113,2024-01-05 11:51:31,8603.81,Card,Electronics,Hyderabad,Hyderabad,3.73,0,3,0
+6448,234,2024-05-16 13:07:25,8571.98,Card,Jewellery,Delhi,Delhi,3.56,0,3,0
+675,247,2024-01-15 10:31:41,8445.28,NetBanking,Crypto,Hyderabad,Hyderabad,4.0,0,3,0
+2124,42,2024-02-15 19:09:50,7873.56,UPI,Gift Cards,Delhi,Chennai,2.73,0,3,0
+6506,176,2024-05-17 20:00:05,7781.5,Card,Shopping,Delhi,Mumbai,3.32,0,3,1
+3528,87,2024-03-16 13:25:11,7422.92,UPI,Food Delivery,Delhi,Mumbai,3.46,0,3,0
+8038,145,2024-06-20 11:32:23,7222.42,UPI,Gift Cards,Delhi,Delhi,3.38,0,3,0
+8019,146,2024-06-19 20:45:50,7197.32,POS,Pharmacy,Pune,Mumbai,3.49,0,3,0
+6897,90,2024-05-26 13:52:25,7156.6,Card,Jewellery,Bengaluru,Bengaluru,4.57,0,3,0
+2984,59,2024-03-04 12:24:14,6979.47,Card,Electronics,Bengaluru,Bengaluru,3.55,0,3,0
+82,24,2024-01-02 19:50:46,6965.42,UPI,Gift Cards,Pune,Pune,3.17,0,3,0
+5917,24,2024-05-05 15:00:21,6922.79,NetBanking,Crypto,Pune,Pune,3.15,0,3,0
+3805,229,2024-03-23 10:40:22,6845.78,Card,Electronics,Kolkata,Kolkata,4.22,0,3,0
+1475,171,2024-02-01 16:37:10,6840.58,NetBanking,Electronics,Pune,Delhi,2.29,1,3,1
+7883,12,2024-06-16 15:41:04,6786.56,Card,Jewellery,Ahmedabad,Ahmedabad,4.03,0,3,0
+1474,171,2024-02-01 16:27:40,6727.84,Card,Electronics,Pune,Delhi,2.25,0,3,1
+6796,105,2024-05-24 12:45:29,6704.44,UPI,Gift Cards,Kolkata,Kolkata,3.61,0,3,0
+1512,131,2024-02-02 12:28:34,6686.84,Card,Fuel,Chennai,Pune,3.17,0,3,0
+1328,5,2024-01-29 13:07:10,6505.28,Card,Electronics,Delhi,Delhi,3.4,0,3,0
+4167,66,2024-03-31 02:20:55,6400.83,NetBanking,Electronics,Mumbai,Mumbai,2.19,0,3,1
+2481,169,2024-02-23 08:21:57,6397.47,ATM,Cash Withdrawal,Mumbai,Bengaluru,3.48,0,3,0
+8151,28,2024-06-22 21:36:05,6396.34,Card,Electronics,Hyderabad,Bengaluru,2.32,1,3,1
+4622,134,2024-04-09 12:39:22,6289.22,Card,Gift Cards,Hyderabad,Hyderabad,3.29,0,3,0
+234,170,2024-01-05 18:19:26,6230.99,UPI,Gift Cards,Hyderabad,Hyderabad,3.19,0,3,0
+7464,74,2024-06-08 03:13:50,6186.28,UPI,Gift Cards,Ahmedabad,Ahmedabad,2.99,0,3,0
+2855,63,2024-03-01 09:06:40,6077.43,Card,Subscriptions,Pune,Hyderabad,3.08,0,3,0
+2630,114,2024-02-25 19:16:13,6073.78,Card,Electronics,Bengaluru,Bengaluru,4.41,0,3,0
+6518,206,2024-05-18 07:40:34,6067.14,UPI,Gift Cards,Kolkata,Kolkata,3.22,0,3,0
+2251,137,2024-02-18 09:48:19,6064.42,Card,Electronics,Hyderabad,Hyderabad,3.09,0,3,0
+888,43,2024-01-20 01:36:54,5923.21,POS,Fuel,Hyderabad,Hyderabad,3.22,0,3,0
+2427,249,2024-02-21 19:05:23,5902.14,Card,Electronics,Bengaluru,Bengaluru,4.2,0,3,0
+8024,42,2024-06-20 00:36:19,5776.06,Card,Shopping,Bengaluru,Chennai,2.01,0,3,1
+2336,157,2024-02-20 04:13:41,5740.9,NetBanking,Crypto,Ahmedabad,Delhi,1.88,1,3,1
+7016,20,2024-05-28 22:40:16,5655.5,Card,Electronics,Delhi,Delhi,3.04,0,3,0
+956,167,2024-01-21 11:07:05,5560.01,Card,Dining,Chennai,Bengaluru,3.35,0,3,0
+575,248,2024-01-13 15:41:45,5490.9,POS,Shopping,Pune,Kolkata,3.22,0,3,0
+6140,47,2024-05-10 10:10:37,5380.27,Card,Electronics,Pune,Pune,3.14,0,3,0
+226,123,2024-01-05 17:33:08,5255.28,Card,Jewellery,Delhi,Delhi,3.47,0,3,0
+7412,225,2024-06-07 08:24:10,5250.96,NetBanking,Electronics,Kolkata,Chennai,2.71,0,3,1
+8100,141,2024-06-22 02:32:56,5091.7,UPI,Electronics,Bengaluru,Chennai,1.89,1,3,1
+3059,93,2024-03-06 08:41:22,4886.1,Card,Electronics,Delhi,Mumbai,2.85,0,3,0
+5309,4,2024-04-23 15:51:09,4838.56,Card,Electronics,Hyderabad,Pune,2.72,0,3,0
+2546,114,2024-02-24 13:43:23,4836.66,Card,Electronics,Bengaluru,Bengaluru,3.51,0,3,0
+806,40,2024-01-18 02:17:11,4526.78,Card,Electronics,Ahmedabad,Hyderabad,1.51,0,3,1
+8154,28,2024-06-22 21:58:49,4448.11,Card,Travel,Hyderabad,Bengaluru,1.61,4,3,1
+1392,249,2024-01-31 09:17:26,4371.93,Card,Gift Cards,Bengaluru,Bengaluru,3.11,0,3,0
+6600,244,2024-05-20 09:56:06,4302.43,Card,Gift Cards,Delhi,Bengaluru,2.49,0,3,0
+2671,59,2024-02-26 19:31:33,4233.73,Card,Gift Cards,Kolkata,Bengaluru,2.15,0,3,0
+3940,67,2024-03-26 04:52:16,3615.51,NetBanking,Gift Cards,Hyderabad,Mumbai,1.74,0,3,1
+2901,168,2024-03-02 00:40:36,3610.85,UPI,Jewellery,Bengaluru,Ahmedabad,1.73,0,3,1
+2940,64,2024-03-03 02:20:02,2997.42,NetBanking,Jewellery,Delhi,Chennai,1.83,0,3,1
+5844,198,2024-05-04 03:52:55,2760.08,UPI,Gift Cards,Mumbai,Chennai,1.52,0,3,1
+3259,66,2024-03-10 03:50:58,2524.85,NetBanking,Crypto,Bengaluru,Mumbai,0.86,0,3,0
+2682,184,2024-02-27 04:45:03,1986.64,Card,Gift Cards,Ahmedabad,Kolkata,1.14,0,3,0
+8271,36,2024-06-25 03:39:34,1093.02,Card,Electronics,Pune,Bengaluru,0.63,0,3,0
+3475,213,2024-03-15 01:09:33,732.04,Card,Jewellery,Ahmedabad,Hyderabad,0.4,0,3,0

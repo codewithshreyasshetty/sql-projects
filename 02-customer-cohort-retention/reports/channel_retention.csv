@@ -1,0 +1,109 @@
+acquisition_channel,period_index,eligible_customers,active_customers,retention_pct
+Affiliate,0,79,59,74.7
+Affiliate,1,79,18,22.8
+Affiliate,2,79,9,11.4
+Affiliate,3,79,8,10.1
+Affiliate,4,79,10,12.7
+Affiliate,5,79,6,7.6
+Affiliate,6,79,8,10.1
+Affiliate,7,71,7,9.9
+Affiliate,8,62,3,4.8
+Affiliate,9,52,5,9.6
+Affiliate,10,43,1,2.3
+Affiliate,11,40,2,5.0
+Affiliate,12,34,3,8.8
+Affiliate,13,28,3,10.7
+Affiliate,14,21,0,0.0
+Affiliate,15,16,1,6.3
+Affiliate,16,4,0,0.0
+Affiliate,17,2,0,0.0
+Email,0,99,72,72.7
+Email,1,99,28,28.3
+Email,2,99,16,16.2
+Email,3,99,16,16.2
+Email,4,99,16,16.2
+Email,5,99,16,16.2
+Email,6,99,16,16.2
+Email,7,89,13,14.6
+Email,8,78,9,11.5
+Email,9,66,11,16.7
+Email,10,62,6,9.7
+Email,11,49,3,6.1
+Email,12,42,2,4.8
+Email,13,32,2,6.3
+Email,14,22,4,18.2
+Email,15,15,1,6.7
+Email,16,9,0,0.0
+Email,17,5,0,0.0
+Organic Search,0,194,150,77.3
+Organic Search,1,194,70,36.1
+Organic Search,2,194,61,31.4
+Organic Search,3,194,43,22.2
+Organic Search,4,194,45,23.2
+Organic Search,5,194,33,17.0
+Organic Search,6,194,24,12.4
+Organic Search,7,170,27,15.9
+Organic Search,8,150,14,9.3
+Organic Search,9,131,17,13.0
+Organic Search,10,112,18,16.1
+Organic Search,11,94,8,8.5
+Organic Search,12,84,11,13.1
+Organic Search,13,73,14,19.2
+Organic Search,14,53,3,5.7
+Organic Search,15,36,4,11.1
+Organic Search,16,27,2,7.4
+Organic Search,17,11,0,0.0
+Paid Search,0,181,148,81.8
+Paid Search,1,181,44,24.3
+Paid Search,2,181,30,16.6
+Paid Search,3,181,28,15.5
+Paid Search,4,181,32,17.7
+Paid Search,5,181,34,18.8
+Paid Search,6,181,31,17.1
+Paid Search,7,164,23,14.0
+Paid Search,8,144,17,11.8
+Paid Search,9,125,10,8.0
+Paid Search,10,102,13,12.7
+Paid Search,11,84,5,6.0
+Paid Search,12,66,6,9.1
+Paid Search,13,51,8,15.7
+Paid Search,14,45,2,4.4
+Paid Search,15,33,4,12.1
+Paid Search,16,24,1,4.2
+Paid Search,17,13,0,0.0
+Paid Social,0,163,121,74.2
+Paid Social,1,163,28,17.2
+Paid Social,2,163,25,15.3
+Paid Social,3,163,25,15.3
+Paid Social,4,163,21,12.9
+Paid Social,5,163,13,8.0
+Paid Social,6,163,17,10.4
+Paid Social,7,146,18,12.3
+Paid Social,8,127,8,6.3
+Paid Social,9,111,8,7.2
+Paid Social,10,93,8,8.6
+Paid Social,11,79,9,11.4
+Paid Social,12,63,2,3.2
+Paid Social,13,51,1,2.0
+Paid Social,14,40,1,2.5
+Paid Social,15,27,0,0.0
+Paid Social,16,16,0,0.0
+Paid Social,17,9,1,11.1
+Referral,0,78,67,85.9
+Referral,1,78,27,34.6
+Referral,2,78,19,24.4
+Referral,3,78,23,29.5
+Referral,4,78,15,19.2
+Referral,5,78,15,19.2
+Referral,6,78,17,21.8
+Referral,7,67,19,28.4
+Referral,8,58,10,17.2
+Referral,9,51,13,25.5
+Referral,10,48,10,20.8
+Referral,11,44,3,6.8
+Referral,12,30,5,16.7
+Referral,13,20,3,15.0
+Referral,14,18,2,11.1
+Referral,15,14,1,7.1
+Referral,16,6,1,16.7
+Referral,17,4,0,0.0

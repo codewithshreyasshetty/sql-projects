@@ -1,0 +1,90 @@
+product_id,sku,product_name,category,warehouse_name,supplier_name,promised_lead_days,quantity_on_hand,reorder_point,avg_daily_demand,days_of_cover,suggested_order_qty
+2,SKU-0002,Bluetooth Speaker,Electronics,North DC,Shenzhen BrightTech,28,0,3,0.122,0.0,7
+2,SKU-0002,Bluetooth Speaker,Electronics,West DC,Shenzhen BrightTech,28,0,2,0.099,0.0,6
+2,SKU-0002,Bluetooth Speaker,Electronics,South DC,Shenzhen BrightTech,28,0,2,0.05,0.0,3
+2,SKU-0002,Bluetooth Speaker,Electronics,East DC,Shenzhen BrightTech,28,0,1,0.055,0.0,3
+8,SKU-0008,Monitor 27in,Electronics,South DC,Austin Supply Co,10,0,2,0.122,0.0,5
+8,SKU-0008,Monitor 27in,Electronics,East DC,Austin Supply Co,10,0,1,0.088,0.0,4
+13,SKU-0013,Desk Lamp,Home,East DC,Shenzhen BrightTech,28,0,5,0.11,0.0,6
+14,SKU-0014,Air Purifier,Home,North DC,Ho Chi Minh Plastics,24,0,3,0.083,0.0,4
+14,SKU-0014,Air Purifier,Home,West DC,Ho Chi Minh Plastics,24,0,2,0.11,0.0,6
+14,SKU-0014,Air Purifier,Home,South DC,Ho Chi Minh Plastics,24,0,2,0.066,0.0,4
+14,SKU-0014,Air Purifier,Home,East DC,Ho Chi Minh Plastics,24,0,1,0.061,0.0,3
+18,SKU-0018,Storage Box,Home,West DC,Jaipur Textiles,12,0,2,0.094,0.0,4
+18,SKU-0018,Storage Box,Home,South DC,Jaipur Textiles,12,0,1,0.077,0.0,3
+18,SKU-0018,Storage Box,Home,East DC,Jaipur Textiles,12,0,1,0.083,0.0,3
+29,SKU-0029,Desk Organiser,Office,North DC,Gdansk Metalworks,18,0,3,0.149,0.0,7
+29,SKU-0029,Desk Organiser,Office,West DC,Gdansk Metalworks,18,0,3,0.122,0.0,6
+29,SKU-0029,Desk Organiser,Office,South DC,Gdansk Metalworks,18,0,2,0.099,0.0,5
+29,SKU-0029,Desk Organiser,Office,East DC,Gdansk Metalworks,18,0,1,0.066,0.0,3
+50,SKU-0050,Air Fryer,Kitchen,East DC,Bavaria Werk GmbH,21,0,1,0.028,0.0,1
+26,SKU-0026,Ergonomic Chair,Office,North DC,Gdansk Metalworks,18,1,34,1.597,0.6,76
+26,SKU-0026,Ergonomic Chair,Office,West DC,Gdansk Metalworks,18,1,28,1.155,0.9,54
+26,SKU-0026,Ergonomic Chair,Office,South DC,Gdansk Metalworks,18,1,23,0.989,1.0,46
+26,SKU-0026,Ergonomic Chair,Office,East DC,Gdansk Metalworks,18,1,15,0.591,1.7,27
+55,SKU-0055,Cast Iron Pan,Kitchen,South DC,Ho Chi Minh Plastics,24,1,9,0.365,2.7,19
+13,SKU-0013,Desk Lamp,Home,North DC,Shenzhen BrightTech,28,1,10,0.359,2.8,20
+13,SKU-0013,Desk Lamp,Home,West DC,Shenzhen BrightTech,28,1,9,0.254,3.9,14
+55,SKU-0055,Cast Iron Pan,Kitchen,North DC,Ho Chi Minh Plastics,24,2,13,0.503,4.0,25
+55,SKU-0055,Cast Iron Pan,Kitchen,West DC,Ho Chi Minh Plastics,24,2,11,0.409,4.9,20
+13,SKU-0013,Desk Lamp,Home,South DC,Shenzhen BrightTech,28,1,7,0.193,5.2,10
+55,SKU-0055,Cast Iron Pan,Kitchen,East DC,Ho Chi Minh Plastics,24,1,6,0.182,5.5,9
+8,SKU-0008,Monitor 27in,Electronics,North DC,Austin Supply Co,10,1,2,0.166,6.0,6
+8,SKU-0008,Monitor 27in,Electronics,West DC,Austin Supply Co,10,1,2,0.138,7.2,5
+12,SKU-0012,LED Strip Lights,Electronics,West DC,Shenzhen BrightTech,28,1,3,0.122,8.2,6
+18,SKU-0018,Storage Box,Home,North DC,Jaipur Textiles,12,1,2,0.116,8.6,4
+56,SKU-0056,Spice Rack,Kitchen,North DC,Jaipur Textiles,12,4,6,0.459,8.7,15
+17,SKU-0017,Scented Candle,Home,South DC,Shenzhen BrightTech,28,4,15,0.442,9.1,22
+19,SKU-0019,Wall Clock,Home,West DC,Pune Components Ltd,14,3,5,0.326,9.2,11
+44,SKU-0044,Protein Shaker,Fitness,West DC,Austin Supply Co,10,9,13,0.967,9.3,30
+9,SKU-0009,Noise-Cancel Earbuds,Electronics,South DC,Pune Components Ltd,14,6,10,0.641,9.4,22
+56,SKU-0056,Spice Rack,Kitchen,South DC,Jaipur Textiles,12,3,4,0.315,9.5,10
+19,SKU-0019,Wall Clock,Home,South DC,Pune Components Ltd,14,2,4,0.204,9.8,7
+17,SKU-0017,Scented Candle,Home,East DC,Shenzhen BrightTech,28,3,10,0.304,9.9,15
+17,SKU-0017,Scented Candle,Home,West DC,Shenzhen BrightTech,28,6,18,0.597,10.1,29
+19,SKU-0019,Wall Clock,Home,North DC,Pune Components Ltd,14,3,6,0.298,10.1,10
+9,SKU-0009,Noise-Cancel Earbuds,Electronics,West DC,Pune Components Ltd,14,8,12,0.757,10.6,25
+19,SKU-0019,Wall Clock,Home,East DC,Pune Components Ltd,14,1,3,0.094,10.6,3
+38,SKU-0038,Dumbbell Set,Fitness,South DC,Pune Components Ltd,14,12,20,1.116,10.8,37
+17,SKU-0017,Scented Candle,Home,North DC,Shenzhen BrightTech,28,6,22,0.514,11.7,24
+25,SKU-0025,Laptop Stand,Office,East DC,Pune Components Ltd,14,1,2,0.083,12.1,3
+50,SKU-0050,Air Fryer,Kitchen,North DC,Bavaria Werk GmbH,21,1,2,0.083,12.1,3
+12,SKU-0012,LED Strip Lights,Electronics,South DC,Shenzhen BrightTech,28,1,3,0.077,12.9,3
+27,SKU-0027,Standing Desk,Office,South DC,Pune Components Ltd,14,3,3,0.232,12.9,7
+35,SKU-0035,Paper Shredder,Office,West DC,Pune Components Ltd,14,2,2,0.155,12.9,5
+38,SKU-0038,Dumbbell Set,Fitness,East DC,Pune Components Ltd,14,11,13,0.823,13.4,25
+44,SKU-0044,Protein Shaker,Fitness,North DC,Austin Supply Co,10,14,16,1.022,13.7,27
+12,SKU-0012,LED Strip Lights,Electronics,North DC,Shenzhen BrightTech,28,2,4,0.138,14.5,6
+35,SKU-0035,Paper Shredder,Office,North DC,Pune Components Ltd,14,2,2,0.138,14.5,4
+44,SKU-0044,Protein Shaker,Fitness,East DC,Austin Supply Co,10,7,7,0.47,14.9,12
+25,SKU-0025,Laptop Stand,Office,North DC,Pune Components Ltd,14,3,4,0.193,15.5,6
+44,SKU-0044,Protein Shaker,Fitness,South DC,Austin Supply Co,10,11,11,0.702,15.7,17
+25,SKU-0025,Laptop Stand,Office,West DC,Pune Components Ltd,14,2,3,0.122,16.5,3
+25,SKU-0025,Laptop Stand,Office,South DC,Pune Components Ltd,14,2,3,0.122,16.5,3
+47,SKU-0047,Pull-Up Bar,Fitness,East DC,Shenzhen BrightTech,28,1,2,0.061,16.5,3
+38,SKU-0038,Dumbbell Set,Fitness,West DC,Pune Components Ltd,14,21,25,1.26,16.7,34
+9,SKU-0009,Noise-Cancel Earbuds,Electronics,East DC,Pune Components Ltd,14,5,6,0.293,17.1,8
+49,SKU-0049,Coffee Maker,Kitchen,West DC,Ho Chi Minh Plastics,24,2,2,0.116,17.2,4
+9,SKU-0009,Noise-Cancel Earbuds,Electronics,North DC,Pune Components Ltd,14,14,15,0.807,17.4,21
+47,SKU-0047,Pull-Up Bar,Fitness,South DC,Shenzhen BrightTech,28,2,3,0.11,18.1,4
+60,SKU-0060,Mixing Bowls,Kitchen,North DC,Austin Supply Co,10,3,3,0.16,18.7,3
+38,SKU-0038,Dumbbell Set,Fitness,North DC,Pune Components Ltd,14,29,30,1.475,19.7,36
+12,SKU-0012,LED Strip Lights,Electronics,East DC,Shenzhen BrightTech,28,1,2,0.05,20.1,2
+35,SKU-0035,Paper Shredder,Office,East DC,Pune Components Ltd,14,1,1,0.05,20.1,1
+60,SKU-0060,Mixing Bowls,Kitchen,West DC,Austin Supply Co,10,2,2,0.099,20.1,2
+27,SKU-0027,Standing Desk,Office,East DC,Pune Components Ltd,14,2,2,0.094,21.3,2
+35,SKU-0035,Paper Shredder,Office,South DC,Pune Components Ltd,14,2,2,0.088,22.6,2
+36,SKU-0036,Cable Tray,Office,East DC,Ho Chi Minh Plastics,24,1,1,0.039,25.9,1
+49,SKU-0049,Coffee Maker,Kitchen,East DC,Ho Chi Minh Plastics,24,1,1,0.039,25.9,1
+56,SKU-0056,Spice Rack,Kitchen,East DC,Jaipur Textiles,12,3,3,0.116,25.9,2
+5,SKU-0005,USB-C Dock,Electronics,South DC,Bavaria Werk GmbH,21,10,10,0.381,26.2,9
+47,SKU-0047,Pull-Up Bar,Fitness,North DC,Shenzhen BrightTech,28,3,4,0.105,28.6,3
+34,SKU-0034,Desk Pad,Office,North DC,Pune Components Ltd,14,2,2,0.066,30.2,1
+36,SKU-0036,Cable Tray,Office,West DC,Ho Chi Minh Plastics,24,3,3,0.094,31.9,2
+24,SKU-0024,Laundry Basket,Home,North DC,Pune Components Ltd,14,1,1,0.028,36.2,0
+36,SKU-0036,Cable Tray,Office,South DC,Ho Chi Minh Plastics,24,2,2,0.055,36.2,1
+47,SKU-0047,Pull-Up Bar,Fitness,West DC,Shenzhen BrightTech,28,4,4,0.094,42.6,1
+34,SKU-0034,Desk Pad,Office,East DC,Pune Components Ltd,14,1,1,0.022,45.3,0
+50,SKU-0050,Air Fryer,Kitchen,West DC,Bavaria Werk GmbH,21,1,1,0.022,45.3,0
+50,SKU-0050,Air Fryer,Kitchen,South DC,Bavaria Werk GmbH,21,1,1,0.017,60.3,0
+24,SKU-0024,Laundry Basket,Home,West DC,Pune Components Ltd,14,1,1,0.011,90.5,0

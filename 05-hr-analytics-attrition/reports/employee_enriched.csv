@@ -1,0 +1,601 @@
+employee_id,full_name,department,job_role,location,manager_id,hire_date,exit_date,annual_salary_inr,performance_rating,is_leaver,tenure_years,tenure_band
+1,Meera Naidu,Engineering,Engineering Manager,Mumbai,,2019-05-24,,2576000,4,0,5.61,4+ years
+2,Vinod Rao,Engineering,Engineering Manager,Mumbai,,2019-03-17,,2357000,4,0,5.79,4+ years
+3,Aditya Desai,Engineering,Engineering Manager,Mumbai,,2018-03-23,,2554000,3,0,6.78,4+ years
+4,Suresh Shetty,Engineering,Engineering Manager,Remote,,2019-04-03,,3061000,1,0,5.75,4+ years
+5,Rekha Kulkarni,Engineering,Engineering Manager,Mumbai,,2018-10-09,,2269000,2,0,6.23,4+ years
+6,Priya Anand,Engineering,Engineering Manager,Pune,,2020-02-07,,2188000,4,0,4.9,4+ years
+7,Divya Menon,Sales,Sales Manager,Remote,,2020-03-11,,1292000,3,0,4.81,4+ years
+8,Divya Kulkarni,Sales,Sales Manager,Mumbai,,2018-02-03,,1440000,4,0,6.91,4+ years
+9,Shruti Nair,Sales,Sales Manager,Bengaluru,,2018-03-20,,1170000,3,0,6.78,4+ years
+10,Asha Nair,Sales,Sales Manager,Bengaluru,,2018-07-10,,1277000,3,0,6.48,4+ years
+11,Sunita Khan,Sales,Sales Manager,Bengaluru,,2018-09-24,,1352000,4,0,6.27,4+ years
+12,Meera Yadav,Sales,Sales Manager,Pune,,2020-05-23,2023-06-04,1254000,2,1,3.03,2-4 years
+13,Nikhil Bhat,Support,Support Manager,Bengaluru,,2020-05-15,,1318000,4,0,4.63,4+ years
+14,Ishita Yadav,Support,Support Manager,Mumbai,,2018-06-11,,1019000,4,0,6.56,4+ years
+15,Ananya Kulkarni,Support,Support Manager,Pune,,2018-08-18,,1124000,2,0,6.37,4+ years
+16,Vikram Shetty,Support,Support Manager,Remote,,2019-01-13,,1120000,3,0,5.97,4+ years
+17,Amit Kumar,Support,Support Manager,Pune,,2018-03-09,,826000,4,0,6.81,4+ years
+18,Deepak Pillai,Support,Support Manager,Pune,,2018-05-09,,1874000,5,0,6.65,4+ years
+19,Vikram Gupta,Marketing,Marketing Manager,Mumbai,,2018-12-19,,1909000,3,0,6.03,4+ years
+20,Priya Rao,Marketing,Marketing Manager,Bengaluru,,2020-06-08,,1926000,2,0,4.56,4+ years
+21,Nikhil Anand,Marketing,Marketing Manager,Bengaluru,,2018-11-27,,1721000,5,0,6.09,4+ years
+22,Vikram Hegde,Marketing,Marketing Manager,Bengaluru,,2018-07-21,,1481000,4,0,6.45,4+ years
+23,Aditya Pawar,Marketing,Marketing Manager,Pune,,2019-07-01,,1876000,3,0,5.5,4+ years
+24,Arjun Kumar,Marketing,Marketing Manager,Remote,,2019-09-12,,1760000,3,0,5.3,4+ years
+25,Sanjay Gupta,Finance,Finance Manager,Pune,,2018-03-25,,2392000,3,0,6.77,4+ years
+26,Nikhil Hegde,Finance,Finance Manager,Remote,,2018-02-01,,2048000,3,0,6.91,4+ years
+27,Diya Reddy,Finance,Finance Manager,Mumbai,,2019-05-10,,1938000,3,0,5.65,4+ years
+28,Priya Singh,Finance,Finance Manager,Remote,,2019-05-11,,2567000,3,0,5.64,4+ years
+29,Divya Chandra,Finance,Finance Manager,Pune,,2018-11-23,,1860000,5,0,6.11,4+ years
+30,Deepak Das,Finance,Finance Manager,Bengaluru,,2018-11-23,,1400000,3,0,6.11,4+ years
+31,Aditya Kumar,Operations,Operations Manager,Mumbai,,2018-02-21,,1154000,4,0,6.86,4+ years
+32,Aditya Joshi,Operations,Operations Manager,Remote,,2019-08-15,,1398000,4,0,5.38,4+ years
+33,Harish Pillai,Operations,Operations Manager,Remote,,2019-04-24,,1046000,1,0,5.69,4+ years
+34,Anil Bhat,Operations,Operations Manager,Hyderabad,,2018-08-09,2019-06-30,1201000,3,1,0.89,<1 year
+35,Varun Naidu,Operations,Operations Manager,Mumbai,,2019-11-20,,987000,4,0,5.11,4+ years
+36,Sanjay Bose,Operations,Operations Manager,Bengaluru,,2019-02-17,,1245000,3,0,5.87,4+ years
+37,Farah Pawar,Support,Support Specialist,Pune,15,2024-03-16,,626000,3,0,0.79,<1 year
+38,Anjali Bose,Engineering,Software Engineer,Remote,1,2019-06-12,,1865000,5,0,5.56,4+ years
+39,Anjali Yadav,Marketing,Marketing Manager,Mumbai,,2019-08-14,2020-01-31,1646000,3,1,0.47,<1 year
+40,Vikram Singh,Engineering,Software Engineer,Remote,1,2023-02-15,,1918000,2,0,1.88,1-2 years
+41,Anjali Chandra,Engineering,Software Engineer,Hyderabad,5,2021-07-28,,2066000,4,0,3.43,2-4 years
+42,Rajesh Kumar,Engineering,Software Engineer,Bengaluru,6,2023-12-21,,2428000,3,0,1.03,1-2 years
+43,Ananya Shetty,Marketing,Marketing Executive,Mumbai,22,2021-09-18,,732000,3,0,3.29,2-4 years
+44,Ritu Joshi,Support,Support Lead,Bengaluru,13,2024-06-27,,568000,3,0,0.51,<1 year
+45,Sana Khan,Finance,Accountant,Bengaluru,28,2022-04-07,,1248000,1,0,2.74,2-4 years
+46,Neha Gupta,Sales,Account Executive,Mumbai,9,2021-07-08,,1092000,3,0,3.48,2-4 years
+47,Ravi Pawar,Engineering,Software Engineer,Mumbai,3,2023-04-16,2023-12-14,1919000,2,1,0.66,<1 year
+48,Suresh Pawar,Operations,Process Analyst,Hyderabad,31,2022-03-24,,697000,3,0,2.77,2-4 years
+49,Rahul Rao,Marketing,Content Strategist,Hyderabad,22,2020-12-18,,923000,3,0,4.04,4+ years
+50,Rajesh Kulkarni,Engineering,Software Engineer,Pune,6,2020-04-29,,1497000,4,0,4.67,4+ years
+51,Rekha Kumar,Support,Support Manager,Mumbai,,2021-01-25,,990000,3,0,3.93,2-4 years
+52,Meera Kulkarni,Support,Support Lead,Remote,13,2019-08-23,,1035000,3,0,5.36,4+ years
+53,Asha Desai,Marketing,Content Strategist,Bengaluru,19,2020-11-16,,998000,4,0,4.12,4+ years
+54,Shruti Verma,Operations,Operations Manager,Pune,,2019-03-24,,1074000,4,0,5.77,4+ years
+55,Vikram Sharma,Sales,Account Executive,Remote,9,2023-12-16,,916000,2,0,1.04,1-2 years
+56,Rajesh Joshi,Engineering,Software Engineer,Pune,6,2019-10-09,,1795000,3,0,5.23,4+ years
+57,Sanjay Das,Engineering,Engineering Manager,Mumbai,,2021-03-22,,2462000,5,0,3.78,2-4 years
+58,Ishita Rane,Marketing,Content Strategist,Remote,20,2018-06-02,,1231000,5,0,6.58,4+ years
+59,Arjun Sharma,Support,Support Specialist,Bengaluru,16,2022-06-15,,666000,4,0,2.55,2-4 years
+60,Geeta Hegde,Sales,Sales Manager,Pune,,2019-03-16,,1262000,5,0,5.8,4+ years
+61,Anjali Reddy,Support,Support Specialist,Hyderabad,18,2023-07-17,,694000,3,0,1.46,1-2 years
+62,Nikhil Kaur,Sales,Business Development Representative,Pune,7,2020-11-19,2021-12-18,639000,4,1,1.08,1-2 years
+63,Harish Singh,Engineering,Software Engineer,Bengaluru,3,2020-03-02,,1844000,5,0,4.83,4+ years
+64,Shruti Sharma,Sales,Account Executive,Bengaluru,11,2019-01-26,2020-02-07,1192000,2,1,1.03,1-2 years
+65,Sanjay Sharma,Operations,Operations Executive,Bengaluru,36,2020-08-22,,639000,3,0,4.36,4+ years
+66,Pooja Reddy,Support,Support Manager,Mumbai,,2022-01-12,2022-06-12,1084000,4,1,0.41,<1 year
+67,Nikhil Kulkarni,Marketing,Marketing Executive,Pune,20,2023-08-21,,1210000,4,0,1.36,1-2 years
+68,Geeta Naidu,Engineering,Senior Software Engineer,Remote,3,2020-06-16,,1986000,5,0,4.54,4+ years
+69,Neha Mishra,Finance,Accountant,Bengaluru,29,2022-03-11,,907000,3,0,2.81,2-4 years
+70,Divya Iyer,Sales,Account Executive,Remote,8,2018-12-02,,997000,3,0,6.08,4+ years
+71,Priya Reddy,Support,Support Specialist,Mumbai,13,2019-04-05,,783000,3,0,5.74,4+ years
+72,Meera Bhat,Operations,Operations Executive,Mumbai,32,2023-11-02,,777000,3,0,1.16,1-2 years
+73,Pooja Naidu,Finance,Accountant,Bengaluru,25,2018-08-16,2020-03-10,899000,3,1,1.57,1-2 years
+74,Ritu Iyer,Sales,Business Development Representative,Bengaluru,10,2020-11-08,,713000,4,0,4.15,4+ years
+75,Rajesh Verma,Support,Support Manager,Bengaluru,,2021-11-12,,978000,2,0,3.13,2-4 years
+76,Amit Kulkarni,Operations,Operations Executive,Remote,36,2020-01-08,,595000,4,0,4.98,4+ years
+77,Vinod Patel,Engineering,Engineering Manager,Pune,,2022-04-16,,1939000,3,0,2.71,2-4 years
+78,Rekha Chandra,Finance,Financial Analyst,Bengaluru,27,2021-11-25,,1479000,2,0,3.1,2-4 years
+79,Vinod Gupta,Engineering,Software Engineer,Mumbai,77,2020-07-01,,1834000,5,0,4.5,4+ years
+80,Kavya Khan,Engineering,QA Engineer,Remote,5,2020-07-29,,1015000,3,0,4.42,4+ years
+81,Ananya Das,Operations,Process Analyst,Bengaluru,35,2019-04-08,,1058000,4,0,5.73,4+ years
+82,Diya Das,Operations,Operations Manager,Hyderabad,,2019-02-18,,1258000,3,0,5.87,4+ years
+83,Vikram Chandra,Engineering,Senior Software Engineer,Remote,4,2022-07-06,,1928000,4,0,2.49,2-4 years
+84,Ravi Kaur,Engineering,QA Engineer,Pune,1,2020-08-17,,1379000,4,0,4.37,4+ years
+85,Amit Rao,Support,Support Specialist,Bengaluru,14,2021-08-06,,668000,5,0,3.4,2-4 years
+86,Ishita Hegde,Operations,Operations Manager,Pune,,2024-03-30,,1662000,5,0,0.76,<1 year
+87,Lakshmi Singh,Finance,Accountant,Pune,25,2024-03-26,,704000,5,0,0.77,<1 year
+88,Vinod Joshi,Engineering,Senior Software Engineer,Bengaluru,2,2022-07-31,,2348000,2,0,2.42,2-4 years
+89,Asha Gupta,Engineering,Senior Software Engineer,Remote,2,2020-07-12,,2145000,4,0,4.47,4+ years
+90,Varun Khan,Operations,Operations Executive,Mumbai,33,2024-04-01,,914000,3,0,0.75,<1 year
+91,Karan Verma,Engineering,Senior Software Engineer,Bengaluru,3,2018-11-20,,3051000,2,0,6.11,4+ years
+92,Ritu Naidu,Engineering,QA Engineer,Pune,57,2018-06-11,,1107000,4,0,6.56,4+ years
+93,Aarav Khan,Operations,Operations Manager,Remote,,2020-06-07,,871000,3,0,4.57,4+ years
+94,Shruti Desai,Finance,Financial Analyst,Pune,30,2019-04-26,,1376000,4,0,5.68,4+ years
+95,Suresh Rao,Sales,Sales Manager,Bengaluru,,2020-04-17,2021-11-16,1270000,3,1,1.58,1-2 years
+96,Rajesh Mishra,Marketing,Marketing Executive,Hyderabad,23,2023-10-02,,967000,5,0,1.25,1-2 years
+97,Varun Bose,Sales,Account Executive,Remote,8,2020-04-12,2020-10-08,803000,3,1,0.49,<1 year
+98,Karan Singh,Sales,Business Development Representative,Bengaluru,10,2024-06-30,,761000,4,0,0.5,<1 year
+99,Varun Mishra,Support,Support Specialist,Hyderabad,13,2024-05-22,,714000,4,0,0.61,<1 year
+100,Suresh Reddy,Engineering,Engineering Manager,Bengaluru,,2023-07-03,,2311000,3,0,1.5,1-2 years
+101,Diya Chandra,Operations,Operations Executive,Bengaluru,34,2024-02-17,,504000,3,0,0.87,<1 year
+102,Aarav Gupta,Engineering,Senior Software Engineer,Bengaluru,100,2018-11-01,,2382000,5,0,6.17,4+ years
+103,Diya Shetty,Engineering,Engineering Manager,Pune,,2020-08-05,,2956000,3,0,4.41,4+ years
+104,Amit Sharma,Support,Support Specialist,Bengaluru,66,2023-06-03,,675000,4,0,1.58,1-2 years
+105,Nisha Yadav,Finance,Accountant,Remote,25,2021-01-30,,950000,3,0,3.92,2-4 years
+106,Karan Shetty,Marketing,Marketing Executive,Mumbai,22,2020-01-05,2020-07-05,874000,2,1,0.5,<1 year
+107,Meera Hegde,Sales,Business Development Representative,Remote,8,2021-12-22,,663000,3,0,3.03,2-4 years
+108,Asha Joshi,Engineering,QA Engineer,Bengaluru,2,2018-05-10,,1502000,2,0,6.64,4+ years
+109,Anjali Kaur,Engineering,Software Engineer,Remote,77,2018-02-08,,1569000,4,0,6.89,4+ years
+110,Rahul Khan,Engineering,Software Engineer,Remote,77,2019-01-26,,1501000,5,0,5.93,4+ years
+111,Vinod Kaur,Engineering,Engineering Manager,Pune,,2024-05-10,,2590000,2,0,0.64,<1 year
+112,Neha Kaur,Sales,Sales Manager,Bengaluru,,2020-01-05,,1406000,5,0,4.99,4+ years
+113,Manoj Pawar,Support,Support Specialist,Remote,75,2022-06-20,,734000,3,0,2.53,2-4 years
+114,Meera Chandra,Finance,Finance Manager,Hyderabad,,2021-09-20,,1811000,3,0,3.28,2-4 years
+115,Farah Shetty,Operations,Operations Manager,Mumbai,,2021-11-17,,1411000,4,0,3.12,2-4 years
+116,Sunita Das,Engineering,Senior Software Engineer,Mumbai,4,2021-08-29,,2456000,1,0,3.34,2-4 years
+117,Kabir Iyer,Operations,Operations Manager,Bengaluru,,2022-03-18,2024-07-29,963000,4,1,2.37,2-4 years
+118,Manoj Singh,Engineering,Software Engineer,Mumbai,57,2022-04-06,,1769000,4,0,2.74,2-4 years
+119,Vikram Iyer,Engineering,QA Engineer,Bengaluru,77,2019-01-10,,1468000,3,0,5.97,4+ years
+120,Rohan Sharma,Engineering,Senior Software Engineer,Bengaluru,100,2023-01-13,,2330000,3,0,1.97,1-2 years
+121,Nikhil Gupta,Marketing,Marketing Executive,Mumbai,20,2024-03-20,,1078000,3,0,0.78,<1 year
+122,Shruti Kaur,Engineering,Engineering Manager,Mumbai,,2018-12-13,,3064000,4,0,6.05,4+ years
+123,Kavya Gupta,Support,Support Specialist,Bengaluru,18,2022-04-09,2022-10-26,691000,3,1,0.55,<1 year
+124,Sunita Shetty,Engineering,Senior Software Engineer,Pune,100,2018-11-12,,2592000,3,0,6.14,4+ years
+125,Farah Menon,Operations,Operations Executive,Hyderabad,31,2023-02-19,,801000,5,0,1.86,1-2 years
+126,Anil Patel,Operations,Operations Executive,Bengaluru,33,2021-09-11,,784000,3,0,3.3,2-4 years
+127,Sunita Kaur,Engineering,Software Engineer,Hyderabad,4,2020-04-02,,1449000,3,0,4.75,4+ years
+128,Sana Rane,Sales,Sales Manager,Pune,,2021-08-27,,1413000,3,0,3.35,2-4 years
+129,Neha Pillai,Support,Support Specialist,Hyderabad,13,2024-02-13,,730000,1,0,0.88,<1 year
+130,Amit Pawar,Support,Support Specialist,Mumbai,75,2018-10-11,,832000,4,0,6.22,4+ years
+131,Kabir Pillai,Sales,Account Executive,Remote,12,2021-05-25,,911000,4,0,3.6,2-4 years
+132,Amit Bose,Engineering,Software Engineer,Bengaluru,111,2023-05-17,,2022000,3,0,1.63,1-2 years
+133,Rohan Mishra,Marketing,Marketing Executive,Bengaluru,39,2022-01-12,,825000,3,0,2.97,2-4 years
+134,Sanjay Hegde,Operations,Operations Executive,Pune,93,2021-12-25,,545000,2,0,3.02,2-4 years
+135,Rahul Chandra,Operations,Operations Manager,Hyderabad,,2022-06-25,2022-11-05,1381000,4,1,0.36,<1 year
+136,Deepak Kulkarni,Engineering,Software Engineer,Mumbai,5,2024-04-04,,1553000,3,0,0.74,<1 year
+137,Meera Nair,Engineering,Software Engineer,Hyderabad,2,2023-08-12,,2216000,3,0,1.39,1-2 years
+138,Neha Chandra,Operations,Operations Executive,Mumbai,33,2019-08-04,,1132000,3,0,5.41,4+ years
+139,Sana Sharma,Sales,Business Development Representative,Hyderabad,11,2023-05-05,2023-07-27,832000,3,1,0.23,<1 year
+140,Shruti Chandra,Support,Support Manager,Bengaluru,,2019-03-24,,1205000,4,0,5.77,4+ years
+141,Ishita Reddy,Marketing,Marketing Executive,Pune,39,2019-10-18,,829000,3,0,5.2,4+ years
+142,Karan Pillai,Support,Support Manager,Pune,,2022-11-06,,1205000,3,0,2.15,2-4 years
+143,Kabir Kaur,Engineering,QA Engineer,Bengaluru,5,2022-05-12,,1431000,3,0,2.64,2-4 years
+144,Geeta Nair,Engineering,Software Engineer,Bengaluru,100,2024-01-09,,1605000,2,0,0.98,<1 year
+145,Ritu Nair,Engineering,Software Engineer,Mumbai,4,2023-06-28,,1278000,3,0,1.51,1-2 years
+146,Pooja Rane,Marketing,Marketing Executive,Pune,24,2023-02-19,,865000,4,0,1.86,1-2 years
+147,Priya Chandra,Operations,Operations Executive,Mumbai,35,2018-12-14,2020-02-29,675000,3,1,1.21,1-2 years
+148,Sunita Hegde,Operations,Operations Manager,Mumbai,,2019-07-19,,1062000,3,0,5.45,4+ years
+149,Deepak Shetty,Engineering,Software Engineer,Bengaluru,5,2019-12-11,,1344000,2,0,5.06,4+ years
+150,Karan Kumar,Engineering,Software Engineer,Mumbai,3,2022-01-10,,1503000,5,0,2.97,2-4 years
+151,Deepak Joshi,Support,Support Specialist,Bengaluru,66,2024-04-19,,539000,4,0,0.7,<1 year
+152,Nikhil Verma,Support,Support Specialist,Bengaluru,13,2024-05-04,,646000,1,0,0.66,<1 year
+153,Sunita Bose,Engineering,Engineering Manager,Mumbai,,2024-01-12,,2544000,3,0,0.97,<1 year
+154,Divya Bose,Marketing,Marketing Executive,Hyderabad,19,2024-06-03,,1180000,2,0,0.58,<1 year
+155,Shruti Rao,Finance,Financial Analyst,Remote,26,2018-06-20,,1334000,3,0,6.53,4+ years
+156,Deepak Anand,Sales,Account Executive,Remote,12,2018-05-13,2022-06-08,758000,3,1,4.07,4+ years
+157,Farah Hegde,Operations,Process Analyst,Mumbai,148,2020-08-28,,897000,4,0,4.34,4+ years
+158,Diya Kaur,Engineering,Software Engineer,Mumbai,111,2019-07-25,,2062000,4,0,5.44,4+ years
+159,Sanjay Mehta,Engineering,Software Engineer,Remote,153,2021-02-25,,1477000,5,0,3.85,2-4 years
+160,Rohan Patel,Support,Support Manager,Remote,,2023-10-09,,984000,5,0,1.23,1-2 years
+161,Vikram Das,Operations,Process Analyst,Bengaluru,34,2022-08-13,,1300000,4,0,2.38,2-4 years
+162,Rekha Joshi,Operations,Operations Manager,Bengaluru,,2021-08-12,,940000,4,0,3.39,2-4 years
+163,Meera Menon,Finance,Finance Manager,Mumbai,,2021-01-05,,1724000,2,0,3.99,2-4 years
+164,Geeta Joshi,Engineering,QA Engineer,Mumbai,6,2021-02-13,,1145000,4,0,3.88,2-4 years
+165,Suresh Anand,Finance,Accountant,Bengaluru,28,2018-01-11,,1333000,2,0,6.97,4+ years
+166,Neha Joshi,Engineering,QA Engineer,Bengaluru,2,2023-12-30,,1020000,3,0,1.0,1-2 years
+167,Anjali Bhat,Sales,Account Executive,Pune,95,2021-03-07,,806000,3,0,3.82,2-4 years
+168,Geeta Sharma,Engineering,QA Engineer,Bengaluru,77,2018-07-18,,1531000,1,0,6.46,4+ years
+169,Vikram Bhat,Sales,Sales Manager,Pune,,2019-10-10,,1387000,5,0,5.23,4+ years
+170,Divya Mehta,Operations,Operations Executive,Bengaluru,115,2019-10-14,,722000,4,0,5.22,4+ years
+171,Nisha Hegde,Engineering,Software Engineer,Bengaluru,2,2019-11-09,,1979000,4,0,5.14,4+ years
+172,Vikram Kaur,Operations,Operations Executive,Bengaluru,115,2019-01-25,,774000,1,0,5.93,4+ years
+173,Nisha Desai,Support,Support Lead,Bengaluru,75,2022-12-28,,1081000,4,0,2.01,2-4 years
+174,Rohan Singh,Sales,Account Executive,Mumbai,11,2018-10-18,2022-09-25,913000,3,1,3.94,2-4 years
+175,Priya Iyer,Engineering,Engineering Manager,Mumbai,,2021-05-10,,3255000,4,0,3.64,2-4 years
+176,Suresh Naidu,Engineering,Software Engineer,Bengaluru,57,2018-02-04,,1972000,4,0,6.9,4+ years
+177,Vikram Mishra,Sales,Business Development Representative,Bengaluru,60,2019-09-13,,819000,3,0,5.3,4+ years
+178,Kavya Hegde,Support,Support Specialist,Bengaluru,51,2022-04-22,,584000,3,0,2.69,2-4 years
+179,Ananya Anand,Operations,Operations Executive,Hyderabad,31,2024-03-16,,586000,3,0,0.79,<1 year
+180,Karan Naidu,Marketing,Marketing Executive,Mumbai,39,2021-05-20,,773000,3,0,3.62,2-4 years
+181,Shruti Joshi,Support,Support Lead,Pune,160,2018-08-12,,897000,3,0,6.39,4+ years
+182,Divya Rane,Marketing,Marketing Executive,Bengaluru,22,2018-10-18,,682000,3,0,6.2,4+ years
+183,Kabir Sharma,Engineering,Senior Software Engineer,Pune,6,2022-05-04,,2650000,3,0,2.66,2-4 years
+184,Harish Mishra,Support,Support Lead,Mumbai,14,2018-02-26,2018-06-04,721000,3,1,0.27,<1 year
+185,Pooja Iyer,Marketing,Marketing Executive,Mumbai,21,2022-07-06,,1069000,4,0,2.49,2-4 years
+186,Ravi Menon,Marketing,Marketing Executive,Pune,24,2020-04-12,,993000,5,0,4.72,4+ years
+187,Shruti Iyer,Engineering,Software Engineer,Remote,57,2018-09-28,,1502000,5,0,6.26,4+ years
+188,Pooja Pawar,Marketing,Marketing Executive,Hyderabad,24,2019-04-21,,1056000,3,0,5.7,4+ years
+189,Suresh Chandra,Operations,Process Analyst,Mumbai,35,2019-12-21,,1009000,4,0,5.03,4+ years
+190,Kavya Naidu,Sales,Sales Manager,Remote,,2020-11-27,2024-07-25,1655000,2,1,3.66,2-4 years
+191,Kabir Joshi,Sales,Account Executive,Mumbai,128,2018-05-01,,826000,3,0,6.67,4+ years
+192,Aditya Kulkarni,Support,Support Specialist,Bengaluru,66,2022-01-15,,752000,2,0,2.96,2-4 years
+193,Aarav Verma,Sales,Account Executive,Remote,95,2019-02-26,,1087000,2,0,5.85,4+ years
+194,Manoj Rane,Finance,Finance Manager,Bengaluru,,2018-02-20,,1656000,3,0,6.86,4+ years
+195,Ravi Das,Marketing,Content Strategist,Mumbai,21,2018-05-25,,715000,4,0,6.6,4+ years
+196,Harish Pawar,Support,Support Lead,Remote,18,2021-08-03,2022-10-18,753000,3,1,1.21,1-2 years
+197,Geeta Anand,Engineering,Engineering Manager,Bengaluru,,2020-01-05,,2809000,1,0,4.99,4+ years
+198,Aarav Kulkarni,Engineering,Software Engineer,Bengaluru,153,2021-06-26,,1935000,3,0,3.52,2-4 years
+199,Sunita Mishra,Engineering,Software Engineer,Hyderabad,4,2024-04-28,,1693000,3,0,0.68,<1 year
+200,Aarav Rane,Operations,Process Analyst,Mumbai,135,2024-02-17,,650000,4,0,0.87,<1 year
+201,Manoj Anand,Engineering,Software Engineer,Hyderabad,111,2020-08-12,2021-09-07,1284000,4,1,1.07,1-2 years
+202,Shruti Gupta,Support,Support Lead,Mumbai,51,2021-06-13,,797000,2,0,3.55,2-4 years
+203,Lakshmi Gupta,Support,Support Specialist,Hyderabad,142,2018-09-03,2019-05-29,709000,3,1,0.73,<1 year
+204,Harish Patel,Marketing,Marketing Manager,Pune,,2022-03-06,,1527000,3,0,2.82,2-4 years
+205,Varun Anand,Operations,Operations Manager,Bengaluru,,2022-06-04,,1444000,3,0,2.58,2-4 years
+206,Ravi Pillai,Finance,Accountant,Bengaluru,194,2022-05-29,,1186000,4,0,2.59,2-4 years
+207,Ravi Gupta,Sales,Business Development Representative,Bengaluru,8,2018-11-02,2019-03-21,732000,4,1,0.38,<1 year
+208,Pooja Pillai,Sales,Business Development Representative,Bengaluru,169,2022-01-07,,655000,5,0,2.98,2-4 years
+209,Anil Verma,Support,Support Specialist,Bengaluru,18,2019-05-07,,830000,3,0,5.65,4+ years
+210,Suresh Menon,Operations,Operations Manager,Mumbai,,2021-09-04,,1403000,2,0,3.32,2-4 years
+211,Asha Das,Support,Support Lead,Bengaluru,75,2021-05-09,2022-11-16,819000,1,1,1.52,1-2 years
+212,Rahul Patel,Sales,Sales Manager,Bengaluru,,2019-02-22,2019-04-18,2273000,4,1,0.15,<1 year
+213,Varun Rane,Sales,Account Executive,Hyderabad,95,2022-06-29,,769000,4,0,2.51,2-4 years
+214,Deepak Yadav,Sales,Business Development Representative,Bengaluru,169,2018-03-31,,794000,5,0,6.75,4+ years
+215,Nisha Kumar,Engineering,QA Engineer,Hyderabad,77,2021-09-20,,1684000,2,0,3.28,2-4 years
+216,Ishita Kulkarni,Support,Support Specialist,Bengaluru,14,2023-07-26,,848000,1,0,1.43,1-2 years
+217,Farah Das,Marketing,Marketing Executive,Pune,24,2020-02-06,,876000,2,0,4.9,4+ years
+218,Diya Iyer,Sales,Business Development Representative,Bengaluru,9,2023-08-06,,801000,3,0,1.4,1-2 years
+219,Vinod Yadav,Engineering,Software Engineer,Bengaluru,3,2019-07-17,,1309000,4,0,5.46,4+ years
+220,Sunita Kulkarni,Marketing,Marketing Executive,Remote,39,2022-04-16,,1006000,4,0,2.71,2-4 years
+221,Ananya Bhat,Sales,Account Executive,Hyderabad,7,2023-08-20,,852000,1,0,1.37,1-2 years
+222,Lakshmi Kulkarni,Engineering,Software Engineer,Hyderabad,197,2021-02-24,,1794000,2,0,3.85,2-4 years
+223,Diya Mishra,Finance,Finance Manager,Remote,,2020-08-11,,2064000,4,0,4.39,4+ years
+224,Manoj Kulkarni,Engineering,Engineering Manager,Remote,,2020-06-17,,2688000,3,0,4.54,4+ years
+225,Ritu Sharma,Support,Support Specialist,Hyderabad,18,2019-12-13,,716000,4,0,5.05,4+ years
+226,Sanjay Khan,Engineering,Software Engineer,Hyderabad,175,2021-12-11,,1938000,5,0,3.06,2-4 years
+227,Ananya Chandra,Support,Support Lead,Mumbai,140,2023-07-10,,768000,1,0,1.48,1-2 years
+228,Ravi Verma,Operations,Operations Executive,Bengaluru,86,2021-09-20,,702000,5,0,3.28,2-4 years
+229,Divya Desai,Sales,Account Executive,Remote,12,2019-08-04,,944000,4,0,5.41,4+ years
+230,Ravi Patel,Marketing,Content Strategist,Remote,21,2022-06-09,,736000,3,0,2.56,2-4 years
+231,Farah Yadav,Operations,Operations Manager,Mumbai,,2022-11-25,,1334000,4,0,2.1,2-4 years
+232,Nikhil Patel,Operations,Operations Executive,Bengaluru,135,2019-12-20,,486000,3,0,5.03,4+ years
+233,Sanjay Verma,Support,Support Lead,Bengaluru,14,2018-01-08,,1223000,3,0,6.98,4+ years
+234,Rahul Hegde,Marketing,Marketing Executive,Pune,204,2021-07-27,,796000,5,0,3.43,2-4 years
+235,Aditya Hegde,Engineering,Software Engineer,Remote,111,2023-07-26,,1892000,3,0,1.43,1-2 years
+236,Anjali Pillai,Engineering,Software Engineer,Bengaluru,153,2018-12-30,,1963000,4,0,6.0,4+ years
+237,Manoj Pillai,Engineering,Engineering Manager,Hyderabad,,2020-05-08,2020-06-23,2720000,3,1,0.13,<1 year
+238,Vinod Menon,Sales,Sales Manager,Bengaluru,,2019-11-13,,1481000,5,0,5.13,4+ years
+239,Deepak Iyer,Sales,Business Development Representative,Hyderabad,7,2023-05-18,,710000,4,0,1.62,1-2 years
+240,Rohan Iyer,Operations,Operations Executive,Mumbai,33,2018-05-17,,587000,3,0,6.63,4+ years
+241,Anjali Shetty,Finance,Financial Analyst,Remote,25,2022-03-18,,1365000,5,0,2.79,2-4 years
+242,Aditya Shetty,Operations,Operations Executive,Remote,31,2023-06-01,,760000,4,0,1.59,1-2 years
+243,Asha Naidu,Support,Support Specialist,Remote,66,2019-10-06,,744000,5,0,5.24,4+ years
+244,Diya Menon,Marketing,Content Strategist,Pune,22,2024-01-22,,1049000,3,0,0.94,<1 year
+245,Anil Joshi,Sales,Account Executive,Bengaluru,12,2023-07-04,,981000,3,0,1.49,1-2 years
+246,Meera Joshi,Engineering,Senior Software Engineer,Hyderabad,4,2018-04-16,,2627000,3,0,6.71,4+ years
+247,Ishita Pillai,Finance,Accountant,Bengaluru,29,2021-06-17,,1123000,5,0,3.54,2-4 years
+248,Kavya Kaur,Engineering,Software Engineer,Bengaluru,103,2022-12-07,,1341000,3,0,2.07,2-4 years
+249,Ritu Das,Support,Support Manager,Pune,,2019-02-01,,1180000,3,0,5.91,4+ years
+250,Vinod Pawar,Sales,Sales Manager,Remote,,2022-05-05,,1504000,4,0,2.66,2-4 years
+251,Arjun Chandra,Engineering,Senior Software Engineer,Pune,77,2023-04-29,,2088000,3,0,1.68,1-2 years
+252,Farah Patel,Engineering,QA Engineer,Bengaluru,4,2023-10-18,,1215000,4,0,1.2,1-2 years
+253,Vikram Verma,Finance,Financial Analyst,Mumbai,25,2023-01-14,,1637000,5,0,1.96,1-2 years
+254,Priya Kumar,Sales,Account Executive,Pune,12,2022-11-19,,1354000,3,0,2.12,2-4 years
+255,Rekha Bose,Engineering,Senior Software Engineer,Mumbai,1,2021-08-02,,3133000,2,0,3.41,2-4 years
+256,Aarav Yadav,Operations,Operations Manager,Hyderabad,,2021-02-05,,994000,3,0,3.9,2-4 years
+257,Ritu Mishra,Engineering,Engineering Manager,Remote,,2023-11-11,,2762000,2,0,1.14,1-2 years
+258,Rohan Yadav,Support,Support Lead,Bengaluru,160,2019-02-15,,783000,5,0,5.88,4+ years
+259,Sanjay Shetty,Engineering,Software Engineer,Mumbai,237,2024-01-03,,2033000,3,0,0.99,<1 year
+260,Rekha Verma,Operations,Operations Executive,Mumbai,231,2019-12-07,2022-03-28,575000,3,1,2.31,2-4 years
+261,Divya Sharma,Finance,Financial Analyst,Mumbai,223,2021-09-19,,1296000,3,0,3.28,2-4 years
+262,Rohan Anand,Engineering,QA Engineer,Bengaluru,3,2021-05-26,,1221000,3,0,3.6,2-4 years
+263,Amit Shetty,Engineering,Senior Software Engineer,Pune,197,2021-05-15,,2752000,4,0,3.63,2-4 years
+264,Amit Naidu,Support,Support Lead,Mumbai,18,2020-02-09,,822000,3,0,4.89,4+ years
+265,Pooja Desai,Engineering,QA Engineer,Mumbai,6,2023-10-17,,1562000,3,0,1.21,1-2 years
+266,Ishita Khan,Support,Support Specialist,Remote,17,2019-07-10,,522000,4,0,5.48,4+ years
+267,Karan Mehta,Sales,Sales Manager,Mumbai,,2020-04-02,,1486000,3,0,4.75,4+ years
+268,Sana Pawar,Marketing,Marketing Executive,Bengaluru,19,2023-03-17,,811000,3,0,1.79,1-2 years
+269,Asha Kulkarni,Support,Support Specialist,Mumbai,16,2022-03-06,,546000,5,0,2.82,2-4 years
+270,Nikhil Sharma,Marketing,Marketing Executive,Mumbai,22,2020-11-25,,911000,4,0,4.1,4+ years
+271,Rahul Pawar,Marketing,Content Strategist,Bengaluru,204,2019-10-30,,1184000,3,0,5.17,4+ years
+272,Aarav Joshi,Sales,Account Executive,Remote,128,2022-08-05,,721000,3,0,2.41,2-4 years
+273,Suresh Pillai,Engineering,Senior Software Engineer,Bengaluru,103,2019-12-11,,2281000,3,0,5.06,4+ years
+274,Aarav Chandra,Marketing,Marketing Executive,Remote,24,2023-03-27,,889000,3,0,1.77,1-2 years
+275,Rajesh Iyer,Sales,Business Development Representative,Mumbai,169,2022-03-13,,553000,3,0,2.8,2-4 years
+276,Varun Hegde,Sales,Account Executive,Hyderabad,128,2021-02-06,,830000,4,0,3.9,2-4 years
+277,Anil Menon,Engineering,Software Engineer,Pune,57,2021-05-08,,1721000,3,0,3.65,2-4 years
+278,Nikhil Mehta,Sales,Business Development Representative,Remote,12,2019-07-28,,807000,4,0,5.43,4+ years
+279,Vinod Hegde,Engineering,QA Engineer,Hyderabad,100,2022-07-16,,1239000,4,0,2.46,2-4 years
+280,Asha Reddy,Marketing,Marketing Manager,Bengaluru,,2022-01-08,,1594000,3,0,2.98,2-4 years
+281,Ishita Pawar,Support,Support Specialist,Remote,14,2023-04-13,,708000,4,0,1.72,1-2 years
+282,Pooja Gupta,Finance,Accountant,Hyderabad,30,2019-01-01,,1181000,3,0,6.0,4+ years
+283,Ritu Kaur,Engineering,Software Engineer,Remote,257,2021-09-19,2021-12-19,1381000,3,1,0.25,<1 year
+284,Sana Anand,Engineering,Software Engineer,Pune,2,2018-10-19,,1865000,3,0,6.2,4+ years
+285,Amit Kaur,Support,Support Lead,Remote,15,2023-12-11,2024-08-01,832000,4,1,0.64,<1 year
+286,Ishita Mishra,Support,Support Lead,Bengaluru,14,2023-02-18,,889000,2,0,1.87,1-2 years
+287,Aditya Kaur,Operations,Process Analyst,Hyderabad,205,2021-09-24,2022-08-06,785000,4,1,0.87,<1 year
+288,Nisha Menon,Sales,Account Executive,Mumbai,8,2023-06-29,,836000,4,0,1.51,1-2 years
+289,Aarav Bhat,Engineering,QA Engineer,Mumbai,4,2023-05-10,,1238000,2,0,1.65,1-2 years
+290,Shruti Das,Finance,Accountant,Pune,26,2023-12-16,,1113000,2,0,1.04,1-2 years
+291,Arjun Rao,Support,Support Lead,Remote,15,2021-11-11,2022-02-21,821000,3,1,0.28,<1 year
+292,Anjali Gupta,Engineering,Senior Software Engineer,Remote,103,2023-02-11,,2485000,4,0,1.89,1-2 years
+293,Rekha Sharma,Engineering,Software Engineer,Bengaluru,257,2019-07-03,,1324000,3,0,5.5,4+ years
+294,Sana Kulkarni,Finance,Financial Analyst,Hyderabad,223,2019-06-22,2021-03-25,1760000,3,1,1.76,1-2 years
+295,Rohan Hegde,Engineering,Senior Software Engineer,Hyderabad,197,2018-06-03,,1973000,4,0,6.58,4+ years
+296,Manoj Nair,Operations,Operations Executive,Pune,256,2018-07-17,,846000,4,0,6.46,4+ years
+297,Rohan Pawar,Operations,Operations Executive,Mumbai,32,2023-04-28,2024-09-18,697000,4,1,1.39,1-2 years
+298,Harish Naidu,Support,Support Lead,Pune,249,2019-07-16,,762000,3,0,5.46,4+ years
+299,Lakshmi Khan,Engineering,Software Engineer,Mumbai,3,2021-03-03,2022-01-01,1694000,2,1,0.83,<1 year
+300,Neha Desai,Engineering,Software Engineer,Remote,3,2022-08-06,2024-04-25,1682000,3,1,1.72,1-2 years
+301,Sunita Patel,Engineering,Software Engineer,Remote,224,2021-09-16,2023-10-26,1604000,2,1,2.11,2-4 years
+302,Rahul Pillai,Engineering,Software Engineer,Remote,103,2023-09-27,,1641000,2,0,1.26,1-2 years
+303,Sana Nair,Marketing,Marketing Executive,Remote,22,2021-04-27,,896000,4,0,3.68,2-4 years
+304,Anjali Kulkarni,Operations,Process Analyst,Remote,256,2018-07-07,2021-01-22,884000,1,1,2.55,2-4 years
+305,Rekha Menon,Marketing,Marketing Manager,Remote,,2021-01-03,,1631000,4,0,3.99,2-4 years
+306,Rajesh Yadav,Sales,Business Development Representative,Mumbai,11,2021-01-18,,643000,4,0,3.95,2-4 years
+307,Aditya Nair,Operations,Operations Manager,Mumbai,,2019-11-15,,1447000,2,0,5.13,4+ years
+308,Ishita Shetty,Engineering,Software Engineer,Mumbai,103,2023-06-01,,1880000,4,0,1.59,1-2 years
+309,Vikram Joshi,Support,Support Lead,Remote,17,2022-01-08,,662000,4,0,2.98,2-4 years
+310,Kabir Mehta,Sales,Account Executive,Pune,128,2019-04-08,,733000,5,0,5.73,4+ years
+311,Lakshmi Desai,Marketing,Marketing Manager,Hyderabad,,2018-02-20,,1448000,4,0,6.86,4+ years
+312,Manoj Patel,Support,Support Specialist,Hyderabad,14,2019-01-26,,516000,3,0,5.93,4+ years
+313,Harish Anand,Support,Support Manager,Mumbai,,2024-04-05,,1235000,1,0,0.74,<1 year
+314,Shruti Singh,Marketing,Content Strategist,Remote,19,2023-07-24,,871000,4,0,1.44,1-2 years
+315,Meera Pillai,Engineering,Engineering Manager,Mumbai,,2018-07-26,,2222000,3,0,6.43,4+ years
+316,Deepak Singh,Finance,Financial Analyst,Bengaluru,25,2024-06-05,,1308000,3,0,0.57,<1 year
+317,Anil Shetty,Operations,Process Analyst,Pune,86,2023-07-31,,839000,3,0,1.42,1-2 years
+318,Geeta Singh,Support,Support Lead,Mumbai,15,2023-09-14,,820000,3,0,1.3,1-2 years
+319,Deepak Nair,Sales,Business Development Representative,Bengaluru,112,2018-08-11,,765000,3,0,6.39,4+ years
+320,Nikhil Bose,Engineering,Senior Software Engineer,Mumbai,224,2020-06-27,2022-12-12,1750000,1,1,2.46,2-4 years
+321,Amit Nair,Operations,Operations Executive,Bengaluru,148,2019-03-12,,789000,2,0,5.81,4+ years
+322,Rekha Khan,Sales,Business Development Representative,Mumbai,12,2020-03-13,,694000,2,0,4.8,4+ years
+323,Ritu Chandra,Sales,Business Development Representative,Bengaluru,128,2020-02-20,,664000,3,0,4.86,4+ years
+324,Asha Rane,Marketing,Marketing Executive,Mumbai,280,2023-08-06,,835000,1,0,1.4,1-2 years
+325,Ishita Naidu,Engineering,Software Engineer,Hyderabad,100,2023-06-02,,2050000,5,0,1.58,1-2 years
+326,Ravi Chandra,Sales,Sales Manager,Remote,,2019-03-01,,1228000,3,0,5.84,4+ years
+327,Anjali Rao,Sales,Business Development Representative,Mumbai,7,2022-09-11,,961000,4,0,2.31,2-4 years
+328,Harish Rao,Marketing,Content Strategist,Hyderabad,39,2019-07-01,,955000,2,0,5.5,4+ years
+329,Karan Khan,Engineering,Senior Software Engineer,Pune,224,2024-02-22,,2727000,5,0,0.86,<1 year
+330,Vikram Desai,Support,Support Lead,Pune,16,2021-04-05,,696000,4,0,3.74,2-4 years
+331,Rajesh Kaur,Engineering,Software Engineer,Pune,103,2019-12-30,2021-02-16,1251000,3,1,1.13,1-2 years
+332,Diya Pawar,Sales,Business Development Representative,Bengaluru,10,2022-09-06,,671000,4,0,2.32,2-4 years
+333,Diya Desai,Engineering,Senior Software Engineer,Hyderabad,77,2020-12-29,,2320000,3,0,4.01,4+ years
+334,Rohan Shetty,Marketing,Marketing Executive,Remote,19,2020-04-15,2024-04-28,819000,4,1,4.04,4+ years
+335,Nikhil Desai,Support,Support Specialist,Pune,313,2024-04-20,,774000,3,0,0.7,<1 year
+336,Ravi Bose,Operations,Operations Executive,Bengaluru,34,2022-04-12,,591000,3,0,2.72,2-4 years
+337,Rahul Rane,Marketing,Marketing Executive,Pune,23,2020-10-26,,988000,4,0,4.18,4+ years
+338,Anil Khan,Support,Support Specialist,Hyderabad,313,2022-02-15,,885000,4,0,2.87,2-4 years
+339,Harish Nair,Support,Support Specialist,Mumbai,66,2020-03-03,2020-09-26,632000,4,1,0.57,<1 year
+340,Varun Sharma,Support,Support Specialist,Mumbai,140,2022-10-22,2023-05-04,716000,3,1,0.53,<1 year
+341,Farah Kumar,Support,Support Manager,Pune,,2019-09-27,,1485000,3,0,5.26,4+ years
+342,Kabir Yadav,Operations,Operations Executive,Hyderabad,148,2023-07-03,,789000,4,0,1.5,1-2 years
+343,Rahul Bhat,Sales,Business Development Representative,Bengaluru,112,2023-11-23,,688000,2,0,1.11,1-2 years
+344,Farah Chandra,Finance,Accountant,Mumbai,29,2021-09-21,,1194000,3,0,3.28,2-4 years
+345,Farah Rane,Finance,Financial Analyst,Pune,163,2024-04-18,,1614000,1,0,0.7,<1 year
+346,Sana Menon,Operations,Operations Executive,Bengaluru,205,2018-06-13,,481000,4,0,6.55,4+ years
+347,Sunita Verma,Sales,Business Development Representative,Bengaluru,212,2021-03-04,,817000,4,0,3.83,2-4 years
+348,Vinod Bose,Sales,Account Executive,Bengaluru,60,2020-02-28,2020-07-07,927000,3,1,0.36,<1 year
+349,Rohan Khan,Operations,Operations Executive,Mumbai,135,2018-09-26,,761000,3,0,6.26,4+ years
+350,Priya Sharma,Engineering,QA Engineer,Mumbai,2,2022-11-18,,1593000,4,0,2.12,2-4 years
+351,Varun Gupta,Sales,Account Executive,Mumbai,212,2021-09-20,2022-01-05,956000,2,1,0.29,<1 year
+352,Vinod Sharma,Sales,Business Development Representative,Pune,11,2022-07-15,,685000,3,0,2.46,2-4 years
+353,Rohan Rao,Support,Support Specialist,Hyderabad,75,2018-09-17,2024-12-15,655000,4,1,6.25,4+ years
+354,Deepak Menon,Operations,Operations Executive,Mumbai,34,2021-05-19,,582000,4,0,3.62,2-4 years
+355,Asha Anand,Operations,Operations Executive,Pune,210,2018-05-07,2022-03-09,592000,2,1,3.84,2-4 years
+356,Asha Iyer,Operations,Operations Executive,Bengaluru,35,2019-05-20,,744000,1,0,5.62,4+ years
+357,Sana Reddy,Sales,Business Development Representative,Pune,11,2021-11-09,2022-06-14,733000,4,1,0.59,<1 year
+358,Asha Pillai,Engineering,QA Engineer,Pune,100,2024-05-12,,1794000,4,0,0.64,<1 year
+359,Sunita Singh,Sales,Business Development Representative,Mumbai,9,2018-10-27,,665000,2,0,6.18,4+ years
+360,Sunita Pillai,Operations,Operations Manager,Mumbai,,2020-08-18,,1271000,2,0,4.37,4+ years
+361,Nisha Reddy,Operations,Operations Executive,Bengaluru,115,2021-06-06,,697000,3,0,3.57,2-4 years
+362,Nisha Mehta,Support,Support Manager,Hyderabad,,2020-10-05,,954000,4,0,4.24,4+ years
+363,Pooja Joshi,Support,Support Specialist,Pune,15,2019-07-05,,611000,3,0,5.49,4+ years
+364,Vinod Khan,Engineering,Senior Software Engineer,Bengaluru,103,2019-12-21,2020-11-09,2038000,4,1,0.89,<1 year
+365,Rekha Mishra,Operations,Process Analyst,Pune,148,2018-11-10,,801000,4,0,6.14,4+ years
+366,Priya Kulkarni,Operations,Process Analyst,Mumbai,34,2018-05-31,,601000,3,0,6.59,4+ years
+367,Aarav Pawar,Sales,Business Development Representative,Bengaluru,7,2021-04-06,,765000,2,0,3.74,2-4 years
+368,Aditya Reddy,Engineering,QA Engineer,Pune,103,2019-11-11,,1473000,4,0,5.14,4+ years
+369,Suresh Verma,Sales,Account Executive,Bengaluru,95,2024-05-06,,718000,4,0,0.65,<1 year
+370,Rajesh Rane,Support,Support Specialist,Mumbai,18,2023-06-21,2024-03-18,457000,3,1,0.74,<1 year
+371,Kavya Kumar,Engineering,Software Engineer,Hyderabad,153,2018-07-10,,2002000,2,0,6.48,4+ years
+372,Divya Kaur,Support,Support Specialist,Pune,17,2024-06-28,,688000,3,0,0.51,<1 year
+373,Suresh Kumar,Engineering,Senior Software Engineer,Remote,197,2018-11-15,,1988000,5,0,6.13,4+ years
+374,Vikram Pillai,Engineering,Software Engineer,Bengaluru,197,2023-06-18,,1574000,4,0,1.54,1-2 years
+375,Rahul Gupta,Operations,Process Analyst,Hyderabad,36,2018-11-12,2021-02-17,738000,2,1,2.27,2-4 years
+376,Ritu Reddy,Engineering,Engineering Manager,Bengaluru,,2019-04-10,,2688000,3,0,5.73,4+ years
+377,Ishita Chandra,Operations,Operations Executive,Remote,148,2023-10-01,,881000,2,0,1.25,1-2 years
+378,Nikhil Iyer,Marketing,Marketing Executive,Bengaluru,23,2024-04-27,,947000,4,0,0.68,<1 year
+379,Ritu Kumar,Engineering,Software Engineer,Hyderabad,224,2023-04-15,,1709000,4,0,1.71,1-2 years
+380,Anjali Rane,Engineering,Software Engineer,Mumbai,122,2023-09-24,,1488000,3,0,1.27,1-2 years
+381,Priya Shetty,Support,Support Manager,Bengaluru,,2018-10-09,2023-06-18,1061000,2,1,4.69,4+ years
+382,Vinod Chandra,Engineering,Engineering Manager,Hyderabad,,2023-05-04,,3181000,5,0,1.66,1-2 years
+383,Nisha Chandra,Marketing,Marketing Executive,Mumbai,305,2019-01-17,,827000,4,0,5.95,4+ years
+384,Ritu Yadav,Operations,Process Analyst,Hyderabad,32,2018-06-27,,848000,4,0,6.51,4+ years
+385,Meera Rao,Operations,Process Analyst,Pune,93,2024-06-17,,901000,3,0,0.54,<1 year
+386,Aarav Kaur,Finance,Accountant,Mumbai,30,2024-02-06,,1135000,3,0,0.9,<1 year
+387,Divya Nair,Engineering,Software Engineer,Bengaluru,100,2023-10-30,,2020000,4,0,1.17,1-2 years
+388,Sanjay Kulkarni,Marketing,Content Strategist,Pune,311,2020-11-04,,1011000,3,0,4.16,4+ years
+389,Varun Rao,Marketing,Marketing Executive,Pune,20,2022-06-16,,905000,4,0,2.54,2-4 years
+390,Sana Naidu,Operations,Process Analyst,Bengaluru,93,2022-06-19,,712000,4,0,2.54,2-4 years
+391,Farah Desai,Finance,Accountant,Pune,30,2019-10-25,,1260000,4,0,5.19,4+ years
+392,Meera Kumar,Marketing,Marketing Executive,Bengaluru,23,2018-08-02,,1007000,2,0,6.41,4+ years
+393,Rekha Shetty,Sales,Account Executive,Pune,60,2022-11-19,,1001000,3,0,2.12,2-4 years
+394,Lakshmi Rao,Engineering,Senior Software Engineer,Bengaluru,122,2021-03-19,,2478000,4,0,3.79,2-4 years
+395,Aarav Reddy,Support,Support Manager,Bengaluru,,2023-09-23,2024-06-26,926000,2,1,0.76,<1 year
+396,Ritu Khan,Finance,Accountant,Mumbai,163,2021-02-04,,1068000,4,0,3.9,2-4 years
+397,Ritu Kulkarni,Operations,Operations Executive,Mumbai,115,2018-10-09,,859000,4,0,6.23,4+ years
+398,Geeta Rane,Finance,Financial Analyst,Mumbai,26,2021-02-06,,1196000,3,0,3.9,2-4 years
+399,Sana Yadav,Engineering,Engineering Manager,Mumbai,,2018-01-20,2018-12-27,2689000,2,1,0.93,<1 year
+400,Sanjay Joshi,Operations,Process Analyst,Hyderabad,135,2020-11-21,,989000,4,0,4.11,4+ years
+401,Ananya Joshi,Operations,Process Analyst,Bengaluru,117,2021-10-23,,998000,3,0,3.19,2-4 years
+402,Rahul Yadav,Engineering,Software Engineer,Bengaluru,100,2018-10-04,,1533000,3,0,6.24,4+ years
+403,Anjali Iyer,Support,Support Specialist,Pune,75,2021-12-17,,636000,4,0,3.04,2-4 years
+404,Karan Joshi,Support,Support Lead,Hyderabad,160,2020-01-02,,843000,3,0,5.0,4+ years
+405,Shruti Kumar,Engineering,Software Engineer,Pune,1,2020-08-19,,1553000,3,0,4.37,4+ years
+406,Aarav Mishra,Support,Support Manager,Remote,,2019-10-01,2020-01-23,753000,4,1,0.31,<1 year
+407,Sanjay Anand,Sales,Business Development Representative,Bengaluru,9,2018-06-23,,738000,3,0,6.52,4+ years
+408,Kavya Menon,Support,Support Specialist,Bengaluru,140,2020-01-20,,573000,5,0,4.95,4+ years
+409,Sana Desai,Marketing,Marketing Executive,Mumbai,19,2024-06-20,,1030000,3,0,0.53,<1 year
+410,Ravi Kulkarni,Operations,Operations Executive,Pune,205,2021-07-16,2022-03-19,829000,4,1,0.67,<1 year
+411,Ishita Joshi,Engineering,Software Engineer,Mumbai,257,2020-11-29,,1679000,3,0,4.09,4+ years
+412,Rekha Mehta,Engineering,Senior Software Engineer,Mumbai,399,2022-09-13,,2604000,4,0,2.3,2-4 years
+413,Shruti Bose,Operations,Process Analyst,Mumbai,231,2024-05-29,,969000,3,0,0.59,<1 year
+414,Priya Joshi,Sales,Business Development Representative,Hyderabad,11,2022-04-10,,787000,2,0,2.73,2-4 years
+415,Vinod Naidu,Operations,Process Analyst,Bengaluru,205,2019-12-25,,779000,5,0,5.02,4+ years
+416,Rekha Nair,Support,Support Manager,Pune,,2023-06-17,,1083000,3,0,1.54,1-2 years
+417,Varun Kulkarni,Engineering,Senior Software Engineer,Mumbai,57,2018-09-03,2021-12-21,2382000,4,1,3.3,2-4 years
+418,Ananya Gupta,Sales,Sales Manager,Bengaluru,,2024-04-02,,1572000,5,0,0.75,<1 year
+419,Harish Joshi,Operations,Operations Executive,Hyderabad,117,2020-03-25,,586000,3,0,4.77,4+ years
+420,Nikhil Pillai,Support,Support Manager,Pune,,2023-01-05,,934000,5,0,1.99,1-2 years
+421,Farah Kaur,Sales,Account Executive,Mumbai,60,2019-08-17,,1051000,5,0,5.37,4+ years
+422,Kavya Shetty,Operations,Operations Manager,Pune,,2018-10-20,2019-10-19,1014000,2,1,1.0,<1 year
+423,Lakshmi Pillai,Finance,Accountant,Mumbai,28,2021-01-16,,1335000,5,0,3.96,2-4 years
+424,Meera Khan,Marketing,Content Strategist,Bengaluru,19,2020-01-24,2020-10-22,835000,4,1,0.74,<1 year
+425,Lakshmi Mishra,Engineering,Software Engineer,Remote,5,2019-02-26,2022-09-15,2182000,3,1,3.55,2-4 years
+426,Manoj Rao,Finance,Accountant,Bengaluru,194,2019-03-02,,1336000,3,0,5.83,4+ years
+427,Arjun Pawar,Engineering,Software Engineer,Mumbai,77,2021-03-09,,1480000,3,0,3.81,2-4 years
+428,Vinod Rane,Sales,Account Executive,Bengaluru,7,2021-08-25,,927000,4,0,3.35,2-4 years
+429,Lakshmi Hegde,Engineering,Engineering Manager,Pune,,2022-12-28,,3519000,3,0,2.01,2-4 years
+430,Pooja Kulkarni,Operations,Operations Executive,Mumbai,36,2021-06-22,,965000,5,0,3.53,2-4 years
+431,Rajesh Bose,Engineering,QA Engineer,Bengaluru,5,2019-09-30,,1279000,4,0,5.25,4+ years
+432,Nikhil Shetty,Engineering,QA Engineer,Bengaluru,77,2023-07-08,,1283000,5,0,1.48,1-2 years
+433,Shruti Reddy,Support,Support Specialist,Hyderabad,75,2018-01-30,,589000,5,0,6.92,4+ years
+434,Meera Gupta,Engineering,QA Engineer,Pune,237,2022-05-16,,1241000,4,0,2.63,2-4 years
+435,Karan Anand,Engineering,Software Engineer,Bengaluru,197,2023-10-18,,1652000,4,0,1.2,1-2 years
+436,Farah Pillai,Finance,Financial Analyst,Bengaluru,26,2019-07-14,,931000,3,0,5.47,4+ years
+437,Kavya Patel,Sales,Account Executive,Hyderabad,8,2023-07-09,2024-02-13,911000,1,1,0.6,<1 year
+438,Pooja Yadav,Marketing,Marketing Manager,Hyderabad,,2018-02-03,2019-10-19,1596000,3,1,1.71,1-2 years
+439,Priya Verma,Marketing,Marketing Executive,Bengaluru,311,2022-03-02,,683000,3,0,2.83,2-4 years
+440,Karan Bhat,Operations,Operations Executive,Hyderabad,205,2022-05-27,,768000,2,0,2.6,2-4 years
+441,Arjun Khan,Operations,Operations Executive,Mumbai,34,2022-04-12,,748000,4,0,2.72,2-4 years
+442,Rajesh Menon,Support,Support Manager,Pune,,2019-01-20,,968000,3,0,5.95,4+ years
+443,Asha Chandra,Engineering,Software Engineer,Bengaluru,376,2021-07-02,,1745000,4,0,3.5,2-4 years
+444,Diya Anand,Engineering,Software Engineer,Pune,376,2023-05-26,,1542000,4,0,1.6,1-2 years
+445,Rekha Yadav,Support,Support Specialist,Bengaluru,142,2019-04-08,,660000,1,0,5.73,4+ years
+446,Divya Mishra,Sales,Business Development Representative,Bengaluru,128,2018-06-22,,800000,3,0,6.53,4+ years
+447,Diya Verma,Sales,Business Development Representative,Mumbai,10,2019-10-08,,529000,3,0,5.23,4+ years
+448,Rahul Singh,Finance,Accountant,Remote,194,2019-09-23,,1080000,4,0,5.27,4+ years
+449,Vikram Mehta,Marketing,Marketing Executive,Remote,204,2021-11-23,,954000,2,0,3.1,2-4 years
+450,Vinod Desai,Operations,Operations Executive,Mumbai,162,2023-06-11,,613000,4,0,1.56,1-2 years
+451,Anil Rane,Sales,Business Development Representative,Remote,169,2024-05-10,,715000,4,0,0.64,<1 year
+452,Divya Pillai,Sales,Business Development Representative,Bengaluru,190,2019-10-19,2020-09-25,774000,2,1,0.94,<1 year
+453,Ravi Naidu,Operations,Process Analyst,Bengaluru,205,2023-09-04,,780000,1,0,1.33,1-2 years
+454,Asha Patel,Engineering,QA Engineer,Pune,3,2024-01-17,,1374000,4,0,0.96,<1 year
+455,Vikram Reddy,Sales,Business Development Representative,Remote,190,2021-08-14,,599000,2,0,3.38,2-4 years
+456,Arjun Kaur,Finance,Financial Analyst,Pune,223,2020-04-07,,1424000,2,0,4.73,4+ years
+457,Divya Das,Operations,Process Analyst,Pune,422,2022-05-11,,755000,4,0,2.64,2-4 years
+458,Sunita Rane,Engineering,Software Engineer,Remote,399,2018-10-18,,1358000,1,0,6.2,4+ years
+459,Divya Yadav,Operations,Operations Executive,Hyderabad,32,2018-11-24,,576000,3,0,6.1,4+ years
+460,Rohan Nair,Operations,Process Analyst,Hyderabad,117,2020-12-24,,879000,3,0,4.02,4+ years
+461,Ishita Bose,Engineering,Senior Software Engineer,Hyderabad,5,2023-12-18,,2144000,4,0,1.04,1-2 years
+462,Geeta Desai,Marketing,Marketing Executive,Pune,20,2022-08-28,,964000,4,0,2.34,2-4 years
+463,Aditya Bose,Sales,Business Development Representative,Remote,10,2019-03-03,,710000,3,0,5.83,4+ years
+464,Asha Singh,Finance,Financial Analyst,Hyderabad,114,2022-12-20,,1441000,5,0,2.03,2-4 years
+465,Neha Menon,Operations,Operations Manager,Hyderabad,,2022-08-16,,1218000,4,0,2.38,2-4 years
+466,Anil Sharma,Finance,Financial Analyst,Mumbai,194,2020-11-06,,1115000,3,0,4.15,4+ years
+467,Kavya Rane,Engineering,Engineering Manager,Pune,,2021-05-21,,4314000,3,0,3.61,2-4 years
+468,Rohan Verma,Finance,Accountant,Mumbai,27,2024-03-28,,1101000,3,0,0.76,<1 year
+469,Sanjay Menon,Engineering,QA Engineer,Pune,111,2019-10-02,,1413000,3,0,5.25,4+ years
+470,Rajesh Reddy,Sales,Account Executive,Mumbai,11,2020-06-09,,1012000,4,0,4.56,4+ years
+471,Manoj Iyer,Support,Support Specialist,Hyderabad,17,2024-06-18,,670000,4,0,0.54,<1 year
+472,Amit Rane,Finance,Finance Manager,Remote,,2021-10-01,,1799000,3,0,3.25,2-4 years
+473,Manoj Verma,Engineering,Senior Software Engineer,Bengaluru,153,2020-07-17,,2309000,5,0,4.46,4+ years
+474,Rekha Pillai,Sales,Account Executive,Hyderabad,190,2018-06-18,,659000,3,0,6.54,4+ years
+475,Sanjay Naidu,Sales,Account Executive,Bengaluru,9,2024-06-14,,804000,3,0,0.55,<1 year
+476,Nisha Mishra,Operations,Operations Executive,Pune,307,2022-06-24,,718000,3,0,2.52,2-4 years
+477,Asha Shetty,Engineering,Software Engineer,Remote,197,2019-07-07,,1440000,3,0,5.49,4+ years
+478,Sanjay Iyer,Marketing,Marketing Executive,Bengaluru,204,2023-11-18,,912000,3,0,1.12,1-2 years
+479,Ananya Mishra,Sales,Account Executive,Bengaluru,326,2022-08-22,,789000,3,0,2.36,2-4 years
+480,Priya Pillai,Engineering,Software Engineer,Bengaluru,103,2021-12-03,,1713000,4,0,3.08,2-4 years
+481,Anjali Desai,Marketing,Content Strategist,Hyderabad,280,2020-08-14,,1049000,4,0,4.38,4+ years
+482,Neha Bose,Marketing,Marketing Executive,Mumbai,39,2021-06-03,2022-02-02,1043000,3,1,0.67,<1 year
+483,Ananya Menon,Operations,Operations Executive,Pune,54,2020-11-25,,582000,5,0,4.1,4+ years
+484,Farah Mehta,Sales,Account Executive,Bengaluru,11,2023-11-28,2024-10-21,841000,1,1,0.9,<1 year
+485,Divya Anand,Finance,Accountant,Bengaluru,26,2018-02-04,,1339000,4,0,6.9,4+ years
+486,Rahul Menon,Engineering,QA Engineer,Mumbai,6,2021-04-13,,1408000,4,0,3.72,2-4 years
+487,Geeta Bose,Engineering,Senior Software Engineer,Remote,77,2019-02-12,2019-10-03,2700000,3,1,0.64,<1 year
+488,Pooja Singh,Support,Support Lead,Mumbai,160,2018-03-30,,761000,1,0,6.76,4+ years
+489,Harish Mehta,Engineering,QA Engineer,Hyderabad,2,2019-10-06,,1629000,3,0,5.24,4+ years
+490,Ananya Bose,Sales,Account Executive,Remote,9,2020-11-21,,926000,4,0,4.11,4+ years
+491,Farah Anand,Operations,Process Analyst,Pune,256,2020-07-12,2021-10-09,1024000,4,1,1.24,1-2 years
+492,Nisha Rao,Sales,Business Development Representative,Remote,128,2020-07-20,,892000,3,0,4.45,4+ years
+493,Vikram Rao,Engineering,Software Engineer,Pune,111,2021-09-10,,1476000,4,0,3.31,2-4 years
+494,Priya Hegde,Engineering,Engineering Manager,Remote,,2023-11-16,,2794000,5,0,1.13,1-2 years
+495,Priya Naidu,Sales,Business Development Representative,Bengaluru,190,2019-10-10,2020-10-13,621000,5,1,1.01,1-2 years
+496,Deepak Naidu,Engineering,QA Engineer,Remote,77,2021-07-29,,1542000,5,0,3.43,2-4 years
+497,Anil Kaur,Sales,Account Executive,Pune,9,2021-01-26,,955000,2,0,3.93,2-4 years
+498,Rajesh Patel,Sales,Account Executive,Mumbai,169,2020-08-09,2020-12-02,979000,3,1,0.31,<1 year
+499,Karan Das,Engineering,QA Engineer,Bengaluru,3,2023-04-05,,1234000,4,0,1.74,1-2 years
+500,Rahul Naidu,Support,Support Specialist,Pune,381,2018-03-03,,559000,5,0,6.83,4+ years
+501,Farah Joshi,Engineering,QA Engineer,Pune,122,2020-04-10,,1284000,5,0,4.73,4+ years
+502,Arjun Shetty,Marketing,Marketing Manager,Hyderabad,,2023-02-18,,1461000,5,0,1.87,1-2 years
+503,Rohan Pillai,Finance,Accountant,Mumbai,27,2022-04-08,,1048000,5,0,2.73,2-4 years
+504,Arjun Bose,Engineering,Software Engineer,Mumbai,5,2018-06-23,,1367000,4,0,6.52,4+ years
+505,Aditya Gupta,Finance,Financial Analyst,Bengaluru,27,2018-07-21,,1407000,5,0,6.45,4+ years
+506,Geeta Kumar,Operations,Process Analyst,Pune,162,2018-08-12,,986000,4,0,6.39,4+ years
+507,Rekha Gupta,Finance,Financial Analyst,Mumbai,163,2019-01-06,,1302000,4,0,5.98,4+ years
+508,Geeta Iyer,Marketing,Marketing Manager,Bengaluru,,2018-04-13,,1435000,2,0,6.72,4+ years
+509,Manoj Naidu,Marketing,Marketing Manager,Hyderabad,,2019-11-03,,1525000,2,0,5.16,4+ years
+510,Arjun Mishra,Sales,Sales Manager,Bengaluru,,2023-09-27,,1287000,4,0,1.26,1-2 years
+511,Diya Gupta,Sales,Account Executive,Bengaluru,267,2021-10-04,,726000,2,0,3.24,2-4 years
+512,Karan Sharma,Sales,Account Executive,Pune,112,2023-01-02,,819000,3,0,2.0,1-2 years
+513,Rajesh Pillai,Support,Support Specialist,Mumbai,15,2020-11-02,,784000,3,0,4.16,4+ years
+514,Asha Kumar,Sales,Account Executive,Hyderabad,8,2018-11-22,2023-12-28,913000,4,1,5.1,4+ years
+515,Sanjay Kumar,Sales,Account Executive,Pune,9,2018-07-20,2018-10-01,920000,3,1,0.2,<1 year
+516,Arjun Iyer,Support,Support Specialist,Hyderabad,341,2021-09-18,2023-02-03,683000,5,1,1.38,1-2 years
+517,Nikhil Joshi,Support,Support Manager,Bengaluru,,2021-08-15,2023-08-09,936000,2,1,1.98,1-2 years
+518,Neha Shetty,Marketing,Marketing Executive,Bengaluru,509,2021-01-29,,1009000,3,0,3.92,2-4 years
+519,Anil Anand,Finance,Financial Analyst,Bengaluru,30,2024-05-29,,1283000,5,0,0.59,<1 year
+520,Lakshmi Naidu,Support,Support Specialist,Pune,14,2023-11-23,,520000,3,0,1.11,1-2 years
+521,Neha Yadav,Sales,Business Development Representative,Pune,169,2023-07-11,,760000,3,0,1.48,1-2 years
+522,Asha Yadav,Operations,Operations Executive,Pune,360,2022-08-26,,528000,3,0,2.35,2-4 years
+523,Aarav Nair,Engineering,Software Engineer,Pune,197,2018-02-16,2019-01-30,1370000,3,1,0.95,<1 year
+524,Ananya Kumar,Operations,Operations Executive,Bengaluru,307,2021-10-30,,596000,3,0,3.17,2-4 years
+525,Arjun Hegde,Engineering,Software Engineer,Bengaluru,103,2021-09-15,,1919000,3,0,3.29,2-4 years
+526,Vinod Bhat,Sales,Business Development Representative,Mumbai,8,2019-09-29,,494000,4,0,5.26,4+ years
+527,Suresh Iyer,Finance,Financial Analyst,Remote,26,2022-08-23,,1386000,3,0,2.36,2-4 years
+528,Manoj Hegde,Sales,Business Development Representative,Mumbai,212,2021-02-22,,659000,4,0,3.85,2-4 years
+529,Ravi Desai,Engineering,QA Engineer,Bengaluru,399,2019-11-11,,1109000,3,0,5.14,4+ years
+530,Pooja Khan,Operations,Process Analyst,Mumbai,35,2022-08-23,,784000,2,0,2.36,2-4 years
+531,Deepak Chandra,Sales,Business Development Representative,Bengaluru,11,2019-12-18,,836000,4,0,5.04,4+ years
+532,Rajesh Naidu,Operations,Operations Executive,Remote,360,2023-05-31,,864000,5,0,1.59,1-2 years
+533,Lakshmi Pawar,Marketing,Marketing Executive,Remote,305,2021-06-25,,913000,4,0,3.52,2-4 years
+534,Lakshmi Nair,Marketing,Marketing Executive,Bengaluru,280,2020-04-20,,824000,4,0,4.7,4+ years
+535,Arjun Nair,Sales,Business Development Representative,Mumbai,11,2018-06-30,,621000,2,0,6.51,4+ years
+536,Neha Singh,Marketing,Marketing Manager,Bengaluru,,2021-07-03,,1271000,1,0,3.5,2-4 years
+537,Kavya Nair,Marketing,Content Strategist,Bengaluru,21,2021-03-19,2021-09-17,977000,3,1,0.5,<1 year
+538,Suresh Bose,Marketing,Marketing Executive,Bengaluru,438,2024-04-11,,1034000,3,0,0.72,<1 year
+539,Pooja Shetty,Engineering,Software Engineer,Remote,57,2019-08-03,,2097000,3,0,5.41,4+ years
+540,Diya Nair,Sales,Business Development Representative,Mumbai,60,2024-01-24,,610000,3,0,0.94,<1 year
+541,Anjali Kumar,Engineering,Software Engineer,Bengaluru,3,2018-12-19,,1462000,3,0,6.03,4+ years
+542,Geeta Kaur,Engineering,QA Engineer,Bengaluru,237,2023-12-26,,1339000,2,0,1.02,1-2 years
+543,Rajesh Das,Finance,Finance Manager,Remote,,2023-04-03,,2150000,4,0,1.75,1-2 years
+544,Ishita Desai,Operations,Operations Executive,Remote,115,2019-08-12,,779000,4,0,5.39,4+ years
+545,Suresh Joshi,Operations,Process Analyst,Mumbai,307,2021-09-15,2023-05-01,910000,3,1,1.62,1-2 years
+546,Asha Hegde,Sales,Account Executive,Bengaluru,12,2019-12-01,2022-01-10,653000,3,1,2.11,2-4 years
+547,Kabir Singh,Marketing,Marketing Executive,Bengaluru,438,2021-05-22,,768000,3,0,3.61,2-4 years
+548,Kabir Naidu,Marketing,Marketing Executive,Remote,509,2022-11-01,,871000,4,0,2.17,2-4 years
+549,Deepak Reddy,Support,Support Lead,Bengaluru,341,2024-06-09,2024-10-19,880000,3,1,0.36,<1 year
+550,Neha Kumar,Engineering,Software Engineer,Bengaluru,224,2022-07-21,,1496000,2,0,2.45,2-4 years
+551,Deepak Khan,Operations,Operations Executive,Bengaluru,422,2018-01-01,,728000,3,0,7.0,4+ years
+552,Rekha Anand,Operations,Operations Manager,Bengaluru,,2021-07-20,,949000,3,0,3.45,2-4 years
+553,Suresh Nair,Sales,Account Executive,Remote,212,2021-04-19,2023-05-01,1237000,5,1,2.03,2-4 years
+554,Rekha Hegde,Support,Support Specialist,Bengaluru,18,2018-05-08,,741000,3,0,6.65,4+ years
+555,Vikram Khan,Finance,Finance Manager,Pune,,2022-04-17,,1666000,3,0,2.71,2-4 years
+556,Vikram Patel,Engineering,Software Engineer,Bengaluru,382,2022-01-15,,1760000,4,0,2.96,2-4 years
+557,Amit Anand,Support,Support Specialist,Mumbai,16,2018-03-06,,798000,4,0,6.82,4+ years
+558,Nisha Bose,Marketing,Content Strategist,Hyderabad,22,2022-10-10,,1299000,4,0,2.23,2-4 years
+559,Divya Verma,Engineering,QA Engineer,Remote,100,2022-04-25,,1202000,4,0,2.69,2-4 years
+560,Meera Patel,Sales,Business Development Representative,Hyderabad,238,2024-05-16,,732000,3,0,0.63,<1 year
+561,Farah Iyer,Engineering,Engineering Manager,Bengaluru,,2023-11-27,,4294000,4,0,1.1,1-2 years
+562,Ritu Rao,Finance,Finance Manager,Pune,,2018-11-16,,1831000,4,0,6.12,4+ years
+563,Suresh Yadav,Operations,Operations Executive,Bengaluru,135,2021-11-08,,704000,3,0,3.15,2-4 years
+564,Diya Hegde,Support,Support Specialist,Mumbai,15,2019-11-18,,647000,1,0,5.12,4+ years
+565,Ananya Rao,Sales,Account Executive,Mumbai,10,2019-11-24,,730000,3,0,5.1,4+ years
+566,Kavya Mehta,Finance,Financial Analyst,Bengaluru,555,2019-06-04,,1190000,3,0,5.58,4+ years
+567,Priya Pawar,Engineering,Software Engineer,Mumbai,224,2021-02-24,,1569000,4,0,3.85,2-4 years
+568,Sunita Reddy,Marketing,Marketing Executive,Hyderabad,536,2019-12-20,,1017000,3,0,5.03,4+ years
+569,Amit Mishra,Sales,Account Executive,Mumbai,9,2018-05-16,,867000,2,0,6.63,4+ years
+570,Sana Verma,Engineering,Software Engineer,Bengaluru,5,2022-12-08,,1692000,4,0,2.06,2-4 years
+571,Manoj Joshi,Support,Support Lead,Bengaluru,381,2022-06-22,,706000,5,0,2.53,2-4 years
+572,Nisha Shetty,Sales,Business Development Representative,Remote,95,2023-12-13,,694000,4,0,1.05,1-2 years
+573,Shruti Naidu,Sales,Account Executive,Pune,238,2021-01-21,,844000,2,0,3.94,2-4 years
+574,Ishita Singh,Support,Support Lead,Pune,15,2020-03-09,,942000,3,0,4.81,4+ years
+575,Meera Verma,Engineering,Engineering Manager,Remote,,2018-02-04,2019-08-04,2753000,2,1,1.49,1-2 years
+576,Sana Iyer,Support,Support Specialist,Remote,381,2020-06-07,,636000,5,0,4.57,4+ years
+577,Ishita Bhat,Support,Support Lead,Bengaluru,140,2019-06-17,,696000,4,0,5.54,4+ years
+578,Kabir Hegde,Sales,Business Development Representative,Mumbai,95,2020-01-25,,817000,3,0,4.93,4+ years
+579,Varun Reddy,Support,Support Specialist,Hyderabad,442,2021-02-06,,670000,4,0,3.9,2-4 years
+580,Anjali Verma,Engineering,Engineering Manager,Bengaluru,,2021-02-09,,2131000,4,0,3.89,2-4 years
+581,Rekha Reddy,Engineering,Senior Software Engineer,Pune,237,2020-12-20,,2382000,5,0,4.03,4+ years
+582,Rohan Rane,Finance,Financial Analyst,Mumbai,25,2019-03-21,,1394000,2,0,5.78,4+ years
+583,Manoj Mehta,Sales,Account Executive,Bengaluru,212,2020-11-26,2022-05-26,946000,3,1,1.49,1-2 years
+584,Harish Desai,Operations,Operations Executive,Remote,31,2021-09-12,,748000,5,0,3.3,2-4 years
+585,Kabir Bose,Sales,Account Executive,Bengaluru,95,2023-07-03,,766000,4,0,1.5,1-2 years
+586,Rajesh Nair,Marketing,Content Strategist,Pune,311,2022-04-24,,1023000,5,0,2.69,2-4 years
+587,Vinod Anand,Engineering,Software Engineer,Remote,111,2022-01-10,,1495000,2,0,2.97,2-4 years
+588,Karan Reddy,Finance,Accountant,Pune,555,2018-11-26,,1215000,4,0,6.1,4+ years
+589,Sunita Iyer,Marketing,Marketing Manager,Remote,,2022-04-23,,1443000,3,0,2.69,2-4 years
+590,Sunita Menon,Sales,Account Executive,Bengaluru,11,2022-11-29,2023-07-14,803000,4,1,0.62,<1 year
+591,Ananya Verma,Engineering,QA Engineer,Mumbai,197,2024-01-24,,1139000,5,0,0.94,<1 year
+592,Kabir Verma,Engineering,Software Engineer,Hyderabad,561,2021-10-15,2022-03-15,1380000,4,1,0.41,<1 year
+593,Diya Bhat,Engineering,Software Engineer,Bengaluru,103,2023-06-26,,1444000,5,0,1.52,1-2 years
+594,Karan Gupta,Support,Support Manager,Mumbai,,2019-02-03,2021-04-18,896000,3,1,2.2,2-4 years
+595,Kabir Nair,Support,Support Specialist,Bengaluru,420,2022-07-05,,534000,3,0,2.49,2-4 years
+596,Aditya Pillai,Engineering,Software Engineer,Bengaluru,494,2022-08-28,,2363000,2,0,2.34,2-4 years
+597,Aditya Sharma,Engineering,Senior Software Engineer,Remote,100,2018-06-16,,2804000,4,0,6.54,4+ years
+598,Ritu Bhat,Engineering,Software Engineer,Bengaluru,153,2018-11-27,2019-03-31,1975000,1,1,0.34,<1 year
+599,Amit Das,Finance,Finance Manager,Remote,,2023-05-04,,1847000,4,0,1.66,1-2 years
+600,Karan Nair,Sales,Sales Manager,Remote,,2018-06-04,,1260000,3,0,6.58,4+ years

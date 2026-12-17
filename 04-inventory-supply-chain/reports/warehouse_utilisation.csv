@@ -1,0 +1,5 @@
+warehouse_id,warehouse_name,city,capacity_units,units_on_hand,utilisation_pct,free_units,product_lines,zero_stock_lines,stock_value_at_cost
+1,North DC,Delhi,2000,1827,91.3,173,60,3,101317.41
+2,West DC,Mumbai,1900,1516,79.8,384,60,4,91630.64
+3,South DC,Bengaluru,2100,1359,64.7,741,60,5,90821.61
+4,East DC,Kolkata,2100,991,47.2,1109,60,7,67872.35

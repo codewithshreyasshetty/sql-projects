@@ -1,0 +1,5 @@
+lead_time_band,appointments,no_shows,no_show_rate_pct
+0-1 days,2065,223,11.6
+2-7 days,2190,374,18.4
+8-14 days,1064,226,23.0
+15+ days,681,161,25.6

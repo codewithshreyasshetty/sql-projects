@@ -1,0 +1,6 @@
+channel,transactions,fraud_txns,fraud_rate_pct,fraud_value_inr,flagged_txns
+NetBanking,618,37,5.99,816697.19,37
+Card,2208,97,4.39,2539388.16,139
+UPI,3832,52,1.36,1147174.33,71
+ATM,684,0,0.0,0.0,3
+POS,1237,0,0.0,0.0,6
