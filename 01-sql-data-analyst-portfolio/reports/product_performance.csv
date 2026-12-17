@@ -1,0 +1,25 @@
+product_id,product_name,category,units_sold,revenue,profit,profit_margin_pct
+6,Standing Desk,Office,128,66566.25,23302.25,35.0
+12,Robot Vacuum,Home,155,59251.5,18641.5,31.5
+17,Monitor 27in,Electronics,124,38871.35,12335.35,31.7
+5,Ergonomic Chair,Office,111,31963.1,12982.1,40.6
+10,Air Purifier,Home,119,25751.05,9210.05,35.8
+11,Coffee Maker,Home,143,21894.3,8452.3,38.6
+3,Smart Watch,Electronics,92,17740.85,6884.85,38.8
+8,USB-C Dock,Electronics,113,16337.85,6619.85,40.5
+1,Wireless Headphones,Electronics,101,12338.85,5066.85,41.1
+23,Backpack,Office,127,12058.2,5454.2,45.2
+14,Dumbbell Set,Fitness,120,10203.85,4563.85,44.7
+18,Webcam HD,Electronics,112,9540.8,4500.8,47.2
+7,Mechanical Keyboard,Electronics,84,9537.85,4245.85,44.5
+2,Bluetooth Speaker,Electronics,121,9057.35,4096.35,45.2
+24,Power Bank,Electronics,155,7117.25,3397.25,47.7
+16,Smart Scale,Fitness,120,6846.95,3126.95,45.7
+4,Laptop Stand,Office,108,5027.4,2759.4,54.9
+21,Throw Blanket,Home,113,4853.25,2706.25,55.8
+9,Desk Lamp,Home,125,4637.1,2512.1,54.2
+13,Yoga Mat,Fitness,132,4429.25,2713.25,61.3
+22,Plant Pot Set,Home,126,3475.65,2089.65,60.1
+15,Resistance Bands,Fitness,110,2640.0,1760.0,66.7
+19,Notebook Pack,Office,141,2558.35,1571.35,61.4
+20,Water Bottle,Fitness,102,2104.3,1288.3,61.2

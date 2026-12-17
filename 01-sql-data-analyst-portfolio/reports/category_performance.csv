@@ -1,0 +1,5 @@
+category,orders,units_sold,revenue,profit,profit_margin_pct,revenue_share_pct
+Electronics,479,902,120542.15,47147.15,39.1,31.3
+Home,420,781,119862.85,43611.85,36.4,31.1
+Office,354,615,118173.3,46069.3,39.0,30.7
+Fitness,331,584,26224.35,13452.35,51.3,6.8
